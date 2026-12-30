@@ -13,7 +13,8 @@ from playwright.sync_api import sync_playwright
 root = Path(__file__).resolve().parents[1]
 docs = root / "docs"
 repo = "https://github.com/julietaansola/Te-llaman-research/blob/main/"
-for md in [*root.glob("*.md"), *root.glob("protocols/*.md")]:
+runpy.run_path(str(root / "tests/pilot.py"))["verify"]()
+for md in [*root.glob("*.md"), *root.glob("protocols/*.md"), *root.glob("research/**/*.md")]:
     for path in re.findall(r'\]\(([^)]+)\)', md.read_text()):
         if not urlparse(path).scheme:
             assert (md.parent / path).is_file(), path
@@ -31,7 +32,7 @@ library = (docs / "library.html").read_text()
 bib = (root / "bibliography/references.bib").read_text()
 with (root / "bibliography/evidence-matrix.csv").open() as matrix:
     records = list(csv.DictReader(matrix))
-assert len(records) == len(set(row["ID"] for row in records)) == 17
+assert len(records) == len(set(row["ID"] for row in records)) == 19
 for row in records:
     key = row["ID"]
     note = (root / "bibliography/reviews" / (key + ".md")).read_text()
@@ -84,20 +85,24 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
-            for route, lang, count in (("library", "es", 15), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1)):
+            for route, lang, count in (("library", "es", 17), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1), ("measurement", "en", 0)):
                 page.goto(origin + home)
                 page.locator(f'a[href="./{route}.html"]').click()
                 assert page.locator("html").get_attribute("lang") == lang
                 assert page.locator("main h1").count() == 1
-                if route in ("amb-framework", "cognitive-autonomy", "trust-in-silence"):
+                if route in ("amb-framework", "cognitive-autonomy", "trust-in-silence", "measurement"):
                     assert page.locator('article p[lang="es"]').count() == 3
                     assert page.locator("figure figcaption").count() == 2
                     for figure in page.locator("figure").all():
                         assert figure.locator("ol li").count() == 4
                     for link in page.locator('a[href^="#"]').all():
                         assert page.locator(link.get_attribute("href")).count() == 1
-                    expected = 4 if route == "trust-in-silence" else 6
+                    expected = {"measurement": 2, "trust-in-silence": 4}.get(route, 6)
                     assert page.locator('article a[href^="https://doi.org/"]').count() == expected
+                if route == "measurement":
+                    assert page.locator('article a[href="./gate-schedule.csv"][download]').count() == 1
+                    assert page.locator("article p").first.inner_text() != ""
+                    assert page.get_by_text("Research ongoing.", exact=True).count() == 1
                 if route == "trust-in-silence":
                     assert page.locator('#matrix[lang="es"] summary').count() == 11
                     assert page.locator('#matrix a[download][href="./trust-matrix.csv"]').count() == 1
