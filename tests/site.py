@@ -48,5 +48,23 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert not errors, errors
             page.close()
             print(lang, width, "OK")
+    for width in (320, 390, 1280):
+        page = browser.new_page(viewport={"width": width, "height": 850}, java_script_enabled=False)
+        for home in ("/", "/en.html"):
+            page.goto(origin + home)
+            assert page.locator('#documentos a[download]').count() == 2
+            paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
+            assert len(paths) == 2
+            for path in paths:
+                assert page.goto(path).ok
+                assert page.locator("h1").count() == 1
+                page.locator("summary").press("Enter")
+                for a in page.locator('a[href^="#"]').all():
+                    assert page.locator(a.get_attribute("href")).count() == 1
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+                filename = Path(urlparse(path).path).with_suffix(".pdf").name
+                assert (docs / "papers" / filename).read_bytes().startswith(b"%PDF-")
+                assert page.locator(f'a[href="./{filename}"]').count() == 1
+        page.close()
     browser.close()
     server.shutdown()

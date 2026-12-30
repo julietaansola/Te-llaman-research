@@ -69,3 +69,10 @@ footer .links {border-top:1px solid #628080;padding-top:1rem;display:flex;gap:1r
   figure {width:85%}
 }
 figure img {height:auto}
+#documentos .kicker {font:600 .75rem/1.5 ui-monospace,monospace;margin-bottom:.6rem}
+.materials a.download {font:500 .9rem/1.6 system-ui,sans-serif}
+@media(max-width:420px) {
+  header .wrap {position:relative}
+  nav .language {position:absolute;right:0;top:1.25rem}
+  .brand {max-width:calc(100% - 3rem);flex-wrap:wrap}
+}

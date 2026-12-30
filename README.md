@@ -42,3 +42,12 @@ GitHub Pages sirve únicamente la carpeta `docs/` de `main`. El sitio no usa Jav
 
 Para probarlo, instalá Playwright para Python y Chromium (`python -m pip install playwright && python -m playwright install chromium`). Ejecutá `python tests/site.py`. Podés usar un navegador instalado indicando la ruta con la variable `CHROMIUM`.
 
+
+## Documentos de trabajo
+
+Textos de discusión en español con resumen en inglés. Cada documento distingue los antecedentes publicados de las propuestas propias. Ambos son borradores v0.1 sin revisión por pares.
+
+1. [El esfuerzo de estar pendiente](docs/papers/01-estar-pendiente.pdf) · Síntesis narrativa sobre accesibilidad y espera.
+2. [¿Menos esfuerzo o una pantalla más?](docs/papers/02-evaluar-alertas.pdf) · Comentario metodológico del protocolo de embarque.
+
+Para una revisión, mantené alineados el HTML, el PDF y los resúmenes de las dos portadas. Conservá la versión citada del protocolo y registrá los cambios en el diario.
