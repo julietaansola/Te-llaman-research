@@ -63,3 +63,9 @@ Seis textos completos y dos resúmenes pendientes. Documento conceptual sin resu
 [TLR-002 · Waiting to Be Called](research/TLR-002-waiting-to-be-called.md) · [Versión web](docs/waiting-to-be-called.html) · [Fuentes y limitaciones](bibliography/evidence-register.md)
 
 Revisión narrativa sobre salas de espera y aeropuertos, en inglés con resumen en español. Para actualizar la página desde el Markdown, ejecutar `python scripts/render_tlr002.py`. Verificar con `python tests/site.py`.
+
+## Sprint 03 · Marco conceptual de AMB
+
+[TLR-003 · Auditory Monitoring Burden](research/TLR-003-amb-framework.md) · [Versión web](docs/amb-framework.html) · [Biblioteca](bibliography/evidence-register.md)
+
+Modelo provisional con dos figuras y cuatro predicciones. Solo P1 corresponde directamente a la comparación principal vigente. Para regenerar TLR-002 y TLR-003, ejecutar `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.

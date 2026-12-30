@@ -1,4 +1,4 @@
-"""Render TLR-002 from its headings, paragraphs and inline HTTPS links."""
+"""Render the TLR-002 and TLR-003 working papers."""
 from html import escape
 from pathlib import Path
 import re
@@ -7,8 +7,14 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs/waiting-to-be-called.html"
 
 
-def render():
-    source = (ROOT / "research/TLR-002-waiting-to-be-called.md").read_text()
+PAPERS = {
+    "TLR-002-waiting-to-be-called": OUTPUT,
+    "TLR-003-amb-framework": ROOT / "docs/amb-framework.html",
+}
+
+
+def render(name="TLR-002-waiting-to-be-called"):
+    source = (ROOT / "research" / (name + ".md")).read_text()
     blocks = source.strip().split("\n\n")
     title = escape(blocks[0].removeprefix("# "))
     lines = [f"""<!doctype html>
@@ -32,8 +38,32 @@ main a {{text-decoration:underline}}
 <main>
 <nav aria-label="Research"><a href="./index.html" lang="es">Inicio</a> · <a href="./en.html">Home</a> · <a href="./library.html" lang="es">Biblioteca</a> · <a href="#resumen" lang="es">Resumen</a> · <a href="#sources">Sources</a></nav>
 <article id="paper">"""]
+    if name == "TLR-003-amb-framework":
+        lines[0] = lines[0].replace("</style>", """figure {margin:2rem 0;background:#eef4ef;padding:1rem;border-left:4px solid var(--sea)}
+figcaption {font:1.35rem/1.3 var(--serif);margin-bottom:1rem}
+figure ol {list-style:none;padding:0;counter-reset:step;display:grid;gap:.7rem}
+figure li {background:white;padding:.8rem;counter-increment:step}
+figure li::before {content:counter(step,decimal-leading-zero);color:var(--sea);font-weight:bold;margin-right:.6rem}
+figure strong {color:var(--sea)}
+figure span {display:block;margin-top:.35rem}
+@media(min-width:46rem) {figure ol {grid-template-columns:1fr 1fr}}
+@media print {figure {break-inside:avoid}}
+</style>""")
     spanish = False
+    figure_open = False
     for block in blocks:
+        if block.startswith("### Figure "):
+            lines.append(f'<figure><figcaption>{escape(block[4:])}</figcaption>')
+            figure_open = True
+            continue
+        if figure_open:
+            lines.append('<ol role="list">')
+            for step in block.splitlines():
+                label, detail = step.split(". ", 1)[1].split(" — ", 1)
+                lines.append(f'<li><strong>{escape(label)}</strong><span>{escape(detail)}</span></li>')
+            lines.append("</ol></figure>")
+            figure_open = False
+            continue
         tag = "h1" if block.startswith("# ") else "h2" if block.startswith("## ") else "p"
         if tag == "h2":
             spanish = block == "## Resumen"
@@ -48,4 +78,5 @@ main a {{text-decoration:underline}}
 
 
 if __name__ == "__main__":
-    OUTPUT.write_text(render())
+    for name, destination in PAPERS.items():
+        destination.write_text(render(name))

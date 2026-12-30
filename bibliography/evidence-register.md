@@ -1,8 +1,8 @@
 # Biblioteca científica · Te llaman Research
 
-30 de diciembre de 2026 · Once fichas. Siete trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
+30 de diciembre de 2026 · Trece fichas. Nueve trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md)
+[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md)
 
 ## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
@@ -69,3 +69,15 @@ Presentación · texto completo · Directa para la escucha en el aeropuerto. No 
 Passengers with Disabilities: Barriers to Accessible Air Travel Remain
 
 Testimonio institucional · texto completo · Directa para identificar un canal vulnerable. Evaluar qué mensajes llegan al tablero y cuáles solo se emiten por voz.
+
+## [REF-012 · Strand et al. (2020)](reviews/REF-012.md)
+
+Understanding Speech Amid the Jingle and Jangle: Recommendations for Improving Measurement Practices in Listening Effort Research
+
+Artículo metodológico · texto completo · Indirecta. Comparar AMB con explicaciones existentes y documentar qué indica cada medida antes de proponer una puntuación.
+
+## [REF-013 · Koslov et al. (2022)](reviews/REF-013.md)
+
+Distinct monitoring strategies underlie costs and performance in prospective memory
+
+Artículo experimental · texto completo · Indirecta. Separar estrategia, desempeño y esfuerzo percibido. El protocolo actual no requiere seguimiento ocular.

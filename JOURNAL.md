@@ -23,3 +23,9 @@ La serie comienza con una síntesis narrativa y una nota de métodos. Los antece
 [TLR-002 v0.1](research/TLR-002-waiting-to-be-called.md) compara la posibilidad de confirmar un llamado clínico y un cambio de puerta. Se incorpora el trabajo de Selby y colaboradores (REF-009), se centraliza la presentación de Changi ya citada en el protocolo (REF-010) y se agrega el testimonio institucional de la GAO (REF-011). Se distinguen literatura gris, estudios académicos y ejemplos ficticios. Las diferencias entre muestras impiden comparar prevalencias. Danful (REF-006) queda fuera de la síntesis por acceso parcial. Dixon (REF-008) sigue pendiente.
 
 La selección fue narrativa y la redacción contó con asistencia de IA. Pendiente de revisión de la responsable de investigación. Se conservan los instrumentos y la versión de TLR-001. No se realizó trabajo de campo ni se evaluó la eficacia de Te llaman.
+
+## 2026-12-30 · Sprint 03 · Marco conceptual de AMB
+
+[TLR-003 v0.1](research/TLR-003-amb-framework.md) acota la definición de TLR-001. Se distingue el esfuerzo de seguir pendiente de la comprensión de un mensaje y de la búsqueda posterior de confirmación. Una misma acción puede cumplir varias funciones. Los ejemplos son ficticios y las figuras son propuestas conceptuales.
+
+Se incorporan Strand y colaboradores (REF-012) y Koslov y colaboradores (REF-013) como antecedentes indirectos. El texto considera que la atención sostenida u otros conceptos existentes podrían explicar la experiencia. P1 retoma H1 y P2–P4 requieren diseños futuros. Se conservan protocolos e instrumentos, sin puntuación global ni validación del AMB-Q. Borrador asistido por IA, pendiente de revisión de la responsable.
