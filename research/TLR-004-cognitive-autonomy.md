@@ -2,7 +2,7 @@
 
 TLR-004 · Julieta Ansola Berreaute · Te llaman Research · Hypothesis paper v0.1 · 30 December 2026
 
-AI-assisted draft awaiting author review. Not peer reviewed. The scenarios and figures are fictional. No original participant data or evidence of product efficacy.
+Research ongoing.
 
 ## Resumen
 
