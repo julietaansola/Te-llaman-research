@@ -43,3 +43,13 @@ Solo cambia la línea de estado. El contenido, la versión v0.1, los protocolos 
 Se incorporan Smith y colaboradores (REF-014) y Bertschi y colaboradores (REF-015). La evidencia sobre apoyo y relaciones no prueba un efecto en aeropuertos. Danful (REF-006) continúa fuera de la síntesis por acceso parcial. Redacción asistida por IA, pendiente de lectura de la autora y sin revisión por pares.
 
 El encabezado de TLR-004 se simplificó a «Research ongoing.» por decisión editorial. Los escenarios y figuras son ficticios. El artículo no presenta datos de participantes ni resultados de eficacia.
+
+## 2026-12-30 · Sprint 05 · Confianza en el silencio
+
+[TLR-005](research/TLR-005-trust-in-silence.md) distingue la expectativa de enterarse, el significado de un intervalo sin aviso y la conducta observada. La [matriz](docs/trust-matrix.csv) describe once casos ficticios. Los mensajes erróneos de S03 y S04 sirven solo para simular fallos. Las cifras de la segunda figura son ejemplos aritméticos. Las ventanas y las tres predicciones se proponen para discusión en el Sprint 06. No se modificaron instrumentos ni se realizaron pruebas con participantes.
+
+Se agregan Kohn y colaboradores (REF-016) y Wiczorek y Meyer (REF-017) como antecedentes indirectos. Dixon (REF-008) permanece sin lectura integral y fuera de la síntesis.
+
+La política editorial v0.2 unifica la leyenda de estado para los próximos documentos, commits y PR.
+
+Research ongoing.

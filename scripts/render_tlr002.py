@@ -1,6 +1,7 @@
-"""Render working papers TLR-002 through TLR-004."""
+"""Render working papers TLR-002 through TLR-005."""
 from html import escape
 from pathlib import Path
+import csv
 import re
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,7 +12,23 @@ PAPERS = {
     "TLR-002-waiting-to-be-called": OUTPUT,
     "TLR-003-amb-framework": ROOT / "docs/amb-framework.html",
     "TLR-004-cognitive-autonomy": ROOT / "docs/cognitive-autonomy.html",
+    "TLR-005-trust-in-silence": ROOT / "docs/trust-in-silence.html",
 }
+
+
+def render_matrix():
+    with (ROOT / "docs/trust-matrix.csv").open(encoding="utf-8", newline="") as source:
+        rows = csv.DictReader(source)
+        lines = ['<div id="matrix" lang="es">', '<h3>Matriz de confianza y fiabilidad</h3>',
+                 '<p>Once situaciones ficticias para el diseño del estudio. S03 y S04 muestran mensajes incorrectos a propósito, solo para el simulador. Los tiempos son ilustrativos. Las alternativas deben estar disponibles en el lugar.</p>',
+                 '<p><a href="./trust-matrix.csv" download>Descargar matriz en español (CSV)</a></p>']
+        for row in rows:
+            case = row.pop("Caso")
+            lines.append(f'<details><summary>{escape(case)}</summary><dl>')
+            for key, value in row.items():
+                lines.append(f'<dt>{escape(key)}</dt><dd>{escape(value)}</dd>')
+            lines.append('</dl></details>')
+    return "\n".join(lines + ['</div>'])
 
 
 def render(name="TLR-002-waiting-to-be-called"):
@@ -50,9 +67,20 @@ figure span {display:block;margin-top:.35rem}
 @media(min-width:46rem) {figure ol {grid-template-columns:1fr 1fr}}
 @media print {figure {break-inside:avoid}}
 </style>""")
+    if name == "TLR-005-trust-in-silence":
+        lines[0] = lines[0].replace("</style>", """#matrix {margin-block:2rem}
+#matrix h3 {font-size:1.5rem}
+#matrix summary {cursor:pointer;color:var(--sea);font-weight:600;padding:.75rem 0}
+#matrix dt {font-weight:600;margin-top:1rem}
+#matrix dd {margin:0}
+#matrix dl {padding:0 1rem 1rem;border-left:3px solid var(--line)}
+</style>""")
     spanish = False
     figure_open = False
     for block in blocks:
+        if block.endswith("](../docs/trust-matrix.csv)"):
+            lines.append(render_matrix())
+            continue
         if block.startswith("### Figure "):
             lines.append(f'<figure><figcaption>{escape(block[4:])}</figcaption>')
             figure_open = True
@@ -74,6 +102,7 @@ figure span {display:block;margin-top:.35rem}
         if block == "## References and reading notes":
             attr += ' id="sources"'
         body = re.sub(r'\[([^]]+)\]\((https://[^)]+)\)', r'<a href="\2">\1</a>', escape(block.lstrip("# ")))
+        body = re.sub(r'\[([^]]+)\]\(\.\./docs/([a-z-]+\.html)\)', r'<a href="./\2">\1</a>', body)
         lines.append(f"<{tag}{attr}>{body}</{tag}>")
     return "\n".join(lines) + "\n</article>\n</main>\n</body>\n</html>\n"
 

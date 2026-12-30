@@ -1,8 +1,8 @@
 # Biblioteca científica · Te llaman Research
 
-30 de diciembre de 2026 · Quince fichas. Once trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
+30 de diciembre de 2026 · Diecisiete fichas. Trece trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md)
+[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md) · [TLR-005](../research/TLR-005-trust-in-silence.md)
 
 ## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
@@ -93,3 +93,15 @@ Artículo cualitativo · texto completo · Directa para las barreras en recepci�
 Disability as an Interpersonal Experience: A Systematic Review on Dyadic Challenges and Dyadic Coping When One Partner Has a Chronic Physical or Sensory Impairment
 
 Revisión sistemática · texto completo · Indirecta. Examinar las preferencias y la carga de cada integrante sin equiparar ayuda con pérdida de autonomía ni extrapolar a cualquier acompañante.
+
+## [REF-016 · Kohn et al. (2021)](reviews/REF-016.md)
+
+Measurement of Trust in Automation: A Narrative Review and Reference Guide
+
+Revisión narrativa · texto completo · Indirecta. Separar la expectativa declarada, las consultas durante el silencio y la respuesta al aviso.
+
+## [REF-017 · Wiczorek y Meyer (2019)](reviews/REF-017.md)
+
+Effects of Trust, Self-Confidence, and Feedback on the Use of Decision Automation
+
+Artículo experimental · texto completo · Indirecta. Evaluar si informar sobre errores mejora las decisiones ante un fallo y si el efecto depende del desempeño real.
