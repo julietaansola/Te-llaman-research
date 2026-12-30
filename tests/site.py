@@ -55,6 +55,14 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
+            for route, lang, count in (("library", "es", 8), ("beyond-hearing", "en", 6)):
+                page.goto(origin + home)
+                page.locator(f'a[href="./{route}.html"]').click()
+                assert page.locator("html").get_attribute("lang") == lang
+                assert page.locator("main h1").count() == 1
+                assert page.locator('a[href^="https://pubmed.ncbi.nlm.nih.gov/"]').count() == count
+                assert not page.locator("script, iframe, form").count()
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
             for path in paths:
                 assert page.goto(path).ok
                 assert page.locator("h1").count() == 1
