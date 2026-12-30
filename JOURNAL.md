@@ -48,4 +48,8 @@ El encabezado de TLR-004 se simplificó a «Research ongoing.» por decisión ed
 
 [TLR-005](research/TLR-005-trust-in-silence.md) distingue la expectativa de enterarse, el significado de un intervalo sin aviso y la conducta observada. La [matriz](docs/trust-matrix.csv) describe once casos ficticios. Los mensajes erróneos de S03 y S04 sirven solo para simular fallos. Las cifras de la segunda figura son ejemplos aritméticos. Las ventanas y las tres predicciones se proponen para discusión en el Sprint 06. No se modificaron instrumentos ni se realizaron pruebas con participantes.
 
-Se agregan Kohn y colaboradores (REF-016) y Wiczorek y Meyer (REF-017) como antecedentes indirectos. Dixon (REF-008) permanece sin lectura integral y fuera de la síntesis. Documento asistido por IA, pendiente de lectura de la autora y sin revisión por pares. El encabezado público conserva «Research ongoing.».
+Se agregan Kohn y colaboradores (REF-016) y Wiczorek y Meyer (REF-017) como antecedentes indirectos. Dixon (REF-008) permanece sin lectura integral y fuera de la síntesis.
+
+La política editorial v0.2 unifica la leyenda de estado para los próximos documentos, commits y PR.
+
+Research ongoing.
