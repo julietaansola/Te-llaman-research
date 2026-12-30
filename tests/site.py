@@ -2,6 +2,8 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+import csv
+import runpy
 import os
 import re
 from threading import Thread
@@ -15,6 +17,26 @@ for md in [*root.glob("*.md"), *root.glob("protocols/*.md")]:
     for path in re.findall(r'\]\(([^)]+)\)', md.read_text()):
         if not urlparse(path).scheme:
             assert (md.parent / path).is_file(), path
+
+renderer = runpy.run_path(str(root / "scripts/render_tlr002.py"))
+assert renderer["render"]() == renderer["OUTPUT"].read_text()
+library = (docs / "library.html").read_text()
+bib = (root / "bibliography/references.bib").read_text()
+with (root / "bibliography/evidence-matrix.csv").open() as matrix:
+    records = list(csv.DictReader(matrix))
+assert len(records) == len(set(row["ID"] for row in records)) == 11
+for row in records:
+    key = row["ID"]
+    note = (root / "bibliography/reviews" / (key + ".md")).read_text()
+    entry = bib.split("{" + key.replace("-", "") + ",", 1)[1].split("\n}", 1)[0]
+    assert key in library and key in note
+    for field in ("DOI", "PMID"):
+        if row[field]:
+            assert all(row[field] in text for text in (entry, note, library))
+        else:
+            assert key in ("REF-010", "REF-011")
+            url = re.search(r"url = [{]([^}]+)", entry).group(1)
+            assert url in library and url in note
 
 with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=docs)) as server, sync_playwright() as pw:
     Thread(target=server.serve_forever, daemon=True).start()
@@ -55,11 +77,16 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
-            for route, lang, count in (("library", "es", 8), ("beyond-hearing", "en", 6)):
+            for route, lang, count in (("library", "es", 9), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1)):
                 page.goto(origin + home)
                 page.locator(f'a[href="./{route}.html"]').click()
                 assert page.locator("html").get_attribute("lang") == lang
                 assert page.locator("main h1").count() == 1
+                if route == "waiting-to-be-called":
+                    assert page.locator('article p[lang="es"]').count() == 2
+                    for link in page.locator('a[href^="#"]').all():
+                        assert page.locator(link.get_attribute("href")).count() == 1
+                    assert page.locator('article a[href^="https://doi.org/"]').count() == 4
                 assert page.locator('a[href^="https://pubmed.ncbi.nlm.nih.gov/"]').count() == count
                 assert not page.locator("script, iframe, form").count()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

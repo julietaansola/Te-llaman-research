@@ -57,3 +57,9 @@ Para una revisión, mantené alineados el HTML, el PDF y los resúmenes de las d
 [Biblioteca y matriz](bibliography/evidence-register.md) · [Beyond Hearing](research/TLR-001-beyond-hearing.md) · [Biblioteca web](docs/library.html)
 
 Seis textos completos y dos resúmenes pendientes. Documento conceptual sin resultados propios.
+
+## Sprint 02 · Espacios públicos
+
+[TLR-002 · Waiting to Be Called](research/TLR-002-waiting-to-be-called.md) · [Versión web](docs/waiting-to-be-called.html) · [Fuentes y limitaciones](bibliography/evidence-register.md)
+
+Revisión narrativa sobre salas de espera y aeropuertos, en inglés con resumen en español. Para actualizar la página desde el Markdown, ejecutar `python scripts/render_tlr002.py`. Verificar con `python tests/site.py`.

@@ -1,8 +1,8 @@
-# Biblioteca científica · Sprint 01B
+# Biblioteca científica · Te llaman Research
 
-30 de diciembre de 2026 · Seis lecturas de texto completo y dos fichas provisionales. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
+30 de diciembre de 2026 · Once fichas. Siete trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [Documento de trabajo](../research/TLR-001-beyond-hearing.md)
+[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md)
 
 ## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
@@ -51,3 +51,21 @@ Texto completo · Indirecta. Medir confianza, uso y desempeño por separado. Evi
 On the independence of compliance and reliance: are automation false alarms worse than misses?
 
 Solo resumen · pendiente de texto completo · Indirecta. Queda por examinar si el patrón se reproduce en otros contextos. No jerarquizar fallos en aviación con esta comparación.
+
+## [REF-009 · Selby et al. (2026)](reviews/REF-009.md)
+
+Reducing health inequalities in the deaf community: a priority setting exercise
+
+Artículo · texto completo · Directa para la preocupación en la sala. Investigar si se puede confirmar el llamado de forma privada y en la modalidad elegida.
+
+## [REF-010 · Tan Gou Jie Nicole (s. f.)](reviews/REF-010.md)
+
+Hearing loss and travel: Assessing the hearing needs of travelers at airports
+
+Presentación · texto completo · Directa para la escucha en el aeropuerto. No mide vigilancia entre anuncios ni permite calcular vuelos perdidos.
+
+## [REF-011 · Krause (2022)](reviews/REF-011.md)
+
+Passengers with Disabilities: Barriers to Accessible Air Travel Remain
+
+Testimonio institucional · texto completo · Directa para identificar un canal vulnerable. Evaluar qué mensajes llegan al tablero y cuáles solo se emiten por voz.

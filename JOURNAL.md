@@ -17,3 +17,9 @@ La serie comienza con una síntesis narrativa y una nota de métodos. Los antece
 ## 2026-12-30 · Sprint 01B
 
 [Registro de evidencia](bibliography/evidence-register.md) y [TLR-001](research/TLR-001-beyond-hearing.md). Se revisaron seis obras completas. La adenda de Alhanbali se distingue del artículo. Danful y Dixon quedan pendientes por acceso y fuera de la síntesis. La revisión interna anterior orientó la selección y no cuenta como evidencia independiente. Borrador asistido por IA pendiente de lectura humana. Se preservan instrumentos y documentos anteriores. La dificultad para oír un llamado no permite estimar turnos perdidos. AMB sigue siendo una hipótesis y la eficacia de las alertas está por evaluar.
+
+## 2026-12-30 · Sprint 02 · Espacios públicos
+
+[TLR-002 v0.1](research/TLR-002-waiting-to-be-called.md) compara la posibilidad de confirmar un llamado clínico y un cambio de puerta. Se incorpora el trabajo de Selby y colaboradores (REF-009), se centraliza la presentación de Changi ya citada en el protocolo (REF-010) y se agrega el testimonio institucional de la GAO (REF-011). Se distinguen literatura gris, estudios académicos y ejemplos ficticios. Las diferencias entre muestras impiden comparar prevalencias. Danful (REF-006) queda fuera de la síntesis por acceso parcial. Dixon (REF-008) sigue pendiente.
+
+La selección fue narrativa y la redacción contó con asistencia de IA. Pendiente de revisión de la responsable de investigación. Se conservan los instrumentos y la versión de TLR-001. No se realizó trabajo de campo ni se evaluó la eficacia de Te llaman.
