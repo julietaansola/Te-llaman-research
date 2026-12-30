@@ -1,4 +1,4 @@
-"""Render working papers TLR-002 through TLR-005."""
+"""Render working papers TLR-002 through TLR-006."""
 from html import escape
 from pathlib import Path
 import csv
@@ -13,6 +13,7 @@ PAPERS = {
     "TLR-003-amb-framework": ROOT / "docs/amb-framework.html",
     "TLR-004-cognitive-autonomy": ROOT / "docs/cognitive-autonomy.html",
     "TLR-005-trust-in-silence": ROOT / "docs/trust-in-silence.html",
+    "TLR-006-measurement": ROOT / "docs/measurement.html",
 }
 
 
@@ -103,6 +104,7 @@ figure span {display:block;margin-top:.35rem}
             attr += ' id="sources"'
         body = re.sub(r'\[([^]]+)\]\((https://[^)]+)\)', r'<a href="\2">\1</a>', escape(block.lstrip("# ")))
         body = re.sub(r'\[([^]]+)\]\(\.\./docs/([a-z-]+\.html)\)', r'<a href="./\2">\1</a>', body)
+        body = re.sub(r'\[([^]]+)\]\(\.\./docs/gate-schedule\.csv\)', r'<a href="./gate-schedule.csv" download>\1</a>', body)
         lines.append(f"<{tag}{attr}>{body}</{tag}>")
     return "\n".join(lines) + "\n</article>\n</main>\n</body>\n</html>\n"
 

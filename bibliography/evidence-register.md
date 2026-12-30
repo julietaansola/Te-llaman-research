@@ -1,8 +1,8 @@
 # Biblioteca científica · Te llaman Research
 
-30 de diciembre de 2026 · Diecisiete fichas. Trece trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
+30 de diciembre de 2026 · Diecinueve fichas. Quince trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Research ongoing. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md) · [TLR-005](../research/TLR-005-trust-in-silence.md)
+[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md) · [TLR-005](../research/TLR-005-trust-in-silence.md) · [TLR-006](../research/TLR-006-measurement.md)
 
 ## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
@@ -105,3 +105,15 @@ Revisión narrativa · texto completo · Indirecta. Separar la expectativa decla
 Effects of Trust, Self-Confidence, and Feedback on the Use of Decision Automation
 
 Artículo experimental · texto completo · Indirecta. Evaluar si informar sobre errores mejora las decisiones ante un fallo y si el efecto depende del desempeño real.
+
+## [REF-018 · Terwee et al. (2018)](reviews/REF-018.md)
+
+COSMIN methodology for evaluating the content validity of patient-reported outcome measures: a Delphi study
+
+Estudio metodológico · texto completo · Directa para orientar la auditoría de Q1–Q8. Requiere revisión con las personas destinatarias. No valida AMB-Q.
+
+## [REF-019 · Eldridge et al. (2016)](reviews/REF-019.md)
+
+CONSORT 2010 statement: extension to randomised pilot and feasibility trials
+
+Guía metodológica · texto completo · Indirecta para el diseño actual. Orienta la documentación de pérdidas y la decisión de corregir, detener o avanzar sin inferir eficacia.

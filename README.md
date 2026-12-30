@@ -81,3 +81,11 @@ Dos figuras y tres predicciones sobre el acceso directo, la posibilidad de deleg
 [TLR-005 · When Silence Can Be Trusted](research/TLR-005-trust-in-silence.md) · [Versión web](docs/trust-in-silence.html) · [Matriz de confianza y fiabilidad](docs/trust-matrix.csv)
 
 La matriz contiene once situaciones ficticias para diseñar una simulación, con textos de interfaz y medidas candidatas. S03 y S04 reproducen fallos deliberados solo para el simulador. Editar el CSV y ejecutar `python scripts/render_tlr002.py` para regenerar las páginas TLR-002 a TLR-005. Verificar con `python tests/site.py`.
+
+## Sprint 06 · Protocolo y medición
+
+Research ongoing.
+
+[TLR-006](research/TLR-006-measurement.md) · [Versión web](docs/measurement.html) · [Guía de factibilidad](research/pilot/README.md) · [Auditoría de Q1–Q8](research/pilot/audit.md) · [Diccionario](research/pilot/measures.csv) · [Guion ficticio](docs/gate-schedule.csv)
+
+Para comprobar el guion y las reglas de cálculo sin datos personales, ejecutar `python tests/pilot.py`. Regenerar TLR-002 a TLR-006 con `python scripts/render_tlr002.py` y verificar con `python tests/site.py`. No hay convocatoria ni resultados de eficacia.

@@ -1,0 +1,19 @@
+Nivel,Variable,Momento,Unidad o categorías,Regla de análisis,Ausencia o límite
+Bloque,condición y orden,Inicio,A B C y período,Separar orden previsto y realizado,C opcional no equivale a un dato perdido
+Bloque,serie y apoyos,Inicio,X Y Z y modalidad,Examinar desequilibrios por orden y serie,No registrar identidades
+Bloque,tiempo observado,Cierre,Segundos de 0 a 600,Denominador de las tasas por 10 minutos,Sin tiempo positivo no calcular tasas
+Bloque,confianza,Antes y después,Entero 0 a 10,Cambio final menos inicial por bloque,No convertir en probabilidad
+Bloque,esfuerzo,Después,Entero 0 a 10,Principal H1 mediana de diferencias B menos A,Excluir el par incompleto de esta medida
+Bloque,preocupación,Después,Entero 0 a 10,H2 contraste pareado propio,Sin inferencia clínica
+Bloque,ayuda,Después,Entero 0 a 10,H3 contraste pareado propio,No identifica por sí sola autonomía
+Bloque,lectura,Durante,No inició o inició o abandonó,Informar cada estado por condición,Sin inicio no calcular interrupciones
+Bloque,interrupciones,Durante,Recuento,Recuento por 600 segundos observados para H2,No sumar consultas dentro de la misma pausa
+Bloque,consultas,Durante,Destino y motivo,Separar tablero y teléfono por espontáneas o provocadas y normalizar por tiempo,Informar ambiguas aparte
+Evento,emisión,Durante,Segundo real del reloj común,Conservar condición y tipo de evento y destino esperado,Si falta el origen no estimar latencia
+Evento,respuesta correcta,Durante,Segundos desde emisión,Primera correcta hasta 30 inclusive entre relevantes con ventana completa,Separar tardía de ninguna y de observación desconocida
+Evento,omisión de respuesta,Cierre,Fracción,Relevantes sin acierto en plazo entre relevantes evaluables,Excluir ventanas truncadas y observación desconocida
+Evento,presentación correcta en B,Durante,Segundos desde emisión,Verificar aparición visible con destino correcto,Envío solo no prueba presentación
+Evento,omisión técnica en B,Cierre,Fracción,Relevantes sin aparición correcta en plazo entre relevantes técnicamente evaluables,Excluir trazas desconocidas e informar su número
+Evento,falsa alerta en B,Cierre,Fracción,Distractores con aviso indebido entre distractores evaluables,En A y C no aplica
+Evento,incidencia en B,Durante,Tardía o duplicada o sin evento o destino erróneo,Registrar por separado sin duplicar fallos en el numerador,No confundir silencio con falta de instrumentación
+Entrevista,AMB-Q v0.1,Espera pasada,Q1 a Q8 frecuencia 0 a 4,Recuentos y denominador válido por ítem sin sumar,NA NR PR SD y omisión por período separados
