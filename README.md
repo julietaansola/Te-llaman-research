@@ -69,3 +69,9 @@ Revisión narrativa sobre salas de espera y aeropuertos, en inglés con resumen 
 [TLR-003 · Auditory Monitoring Burden](research/TLR-003-amb-framework.md) · [Versión web](docs/amb-framework.html) · [Biblioteca](bibliography/evidence-register.md)
 
 Modelo provisional con dos figuras y cuatro predicciones. Solo P1 corresponde directamente a la comparación principal vigente. Para regenerar TLR-002 y TLR-003, ejecutar `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.
+
+## Sprint 04 · Autonomía cognitiva
+
+[TLR-004 · Functional Independence Does Not Necessarily Imply Cognitive Independence](research/TLR-004-cognitive-autonomy.md) · [Versión web](docs/cognitive-autonomy.html) · [Biblioteca](bibliography/evidence-register.md)
+
+Dos figuras y tres predicciones sobre el acceso directo, la posibilidad de delegar y la libertad de dirigir la atención durante la espera. Regenerar TLR-002 a TLR-004 con `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.

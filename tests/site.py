@@ -25,7 +25,7 @@ library = (docs / "library.html").read_text()
 bib = (root / "bibliography/references.bib").read_text()
 with (root / "bibliography/evidence-matrix.csv").open() as matrix:
     records = list(csv.DictReader(matrix))
-assert len(records) == len(set(row["ID"] for row in records)) == 13
+assert len(records) == len(set(row["ID"] for row in records)) == 15
 for row in records:
     key = row["ID"]
     note = (root / "bibliography/reviews" / (key + ".md")).read_text()
@@ -78,12 +78,12 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
-            for route, lang, count in (("library", "es", 11), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0)):
+            for route, lang, count in (("library", "es", 13), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1)):
                 page.goto(origin + home)
                 page.locator(f'a[href="./{route}.html"]').click()
                 assert page.locator("html").get_attribute("lang") == lang
                 assert page.locator("main h1").count() == 1
-                if route == "amb-framework":
+                if route in ("amb-framework", "cognitive-autonomy"):
                     assert page.locator('article p[lang="es"]').count() == 3
                     assert page.locator("figure figcaption").count() == 2
                     for figure in page.locator("figure").all():

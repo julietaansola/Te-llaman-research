@@ -1,4 +1,4 @@
-"""Render the TLR-002 and TLR-003 working papers."""
+"""Render working papers TLR-002 through TLR-004."""
 from html import escape
 from pathlib import Path
 import re
@@ -10,6 +10,7 @@ OUTPUT = ROOT / "docs/waiting-to-be-called.html"
 PAPERS = {
     "TLR-002-waiting-to-be-called": OUTPUT,
     "TLR-003-amb-framework": ROOT / "docs/amb-framework.html",
+    "TLR-004-cognitive-autonomy": ROOT / "docs/cognitive-autonomy.html",
 }
 
 
@@ -38,7 +39,7 @@ main a {{text-decoration:underline}}
 <main>
 <nav aria-label="Research"><a href="./index.html" lang="es">Inicio</a> · <a href="./en.html">Home</a> · <a href="./library.html" lang="es">Biblioteca</a> · <a href="#resumen" lang="es">Resumen</a> · <a href="#sources">Sources</a></nav>
 <article id="paper">"""]
-    if name == "TLR-003-amb-framework":
+    if any(block.startswith("### Figure ") for block in blocks):
         lines[0] = lines[0].replace("</style>", """figure {margin:2rem 0;background:#eef4ef;padding:1rem;border-left:4px solid var(--sea)}
 figcaption {font:1.35rem/1.3 var(--serif);margin-bottom:1rem}
 figure ol {list-style:none;padding:0;counter-reset:step;display:grid;gap:.7rem}
