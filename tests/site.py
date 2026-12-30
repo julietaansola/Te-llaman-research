@@ -1,0 +1,52 @@
+"""Check both languages, the protocol references and navigation without JavaScript."""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+import os
+import re
+from threading import Thread
+from urllib.parse import urlparse
+from playwright.sync_api import sync_playwright
+
+root = Path(__file__).resolve().parents[1]
+docs = root / "docs"
+repo = "https://github.com/julietaansola/Te-llaman-research/blob/main/"
+for md in [*root.glob("*.md"), *root.glob("protocols/*.md")]:
+    for path in re.findall(r'\]\(([^)]+)\)', md.read_text()):
+        if not urlparse(path).scheme:
+            assert (md.parent / path).is_file(), path
+
+with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=docs)) as server, sync_playwright() as pw:
+    Thread(target=server.serve_forever, daemon=True).start()
+    origin = "http://127.0.0.1:" + str(server.server_port)
+    browser = pw.chromium.launch(executable_path=os.getenv("CHROMIUM"))
+    for width in (320, 390, 768, 900, 1280):
+        for route, lang, switch in (("/", "es-AR", "en"), ("/en.html", "en", "es-AR")):
+            page = browser.new_page(viewport={"width": width, "height": 850}, java_script_enabled=False)
+            errors = []
+            page.on("response", lambda r: errors.append(r.url) if r.status >= 400 or not r.url.startswith(origin) else None)
+            page.goto(origin + route)
+            assert page.locator("html").get_attribute("lang") == lang
+            assert page.locator("main h1").count() == 1
+            assert not page.locator("script, form, iframe").count()
+            assert page.evaluate("Array.from(document.images).every(img => img.naturalWidth > 0)")
+            page.keyboard.press("Tab")
+            assert page.locator(".skip:focus").count() == 1
+            page.keyboard.press("Enter")
+            page.wait_for_url("**/#contenido" if route == "/" else "**/en.html#contenido", timeout=3000)
+            for link in page.locator('a[href^="#"]').all():
+                assert page.locator(link.get_attribute("href")).count() == 1
+            targets = [link.get_attribute("href").removeprefix(repo) for link in page.locator(f'a[href^="{repo}"]').all()]
+            assert set(targets) == {"JOURNAL.md", *(str(p.relative_to(root)) for p in root.glob("protocols/*.md"))}
+            for summary in page.locator("summary").all():
+                summary.focus()
+                summary.press("Enter")
+                assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+            assert page.locator("details[open]").count() == 2
+            page.locator(".language").click()
+            assert page.locator("html").get_attribute("lang") == switch
+            assert not errors, errors
+            page.close()
+            print(lang, width, "OK")
+    browser.close()
+    server.shutdown()

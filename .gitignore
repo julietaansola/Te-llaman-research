@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+.venv/
+.env*
+private/
+data/
+sessions/
+participants/
+consents/
+*.csv
+*.xlsx
+*.wav
+*.m4a
+*.mp3
+*.mp4
+*.jsonl
+*.sqlite*

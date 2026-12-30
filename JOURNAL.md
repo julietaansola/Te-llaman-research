@@ -1,0 +1,11 @@
+# Diario de investigación
+
+## 2026-12-30 · Separación del producto
+
+Te llaman es una de las intervenciones que podemos evaluar. El piloto de turnos mide la operación de una sala. En este estudio queremos entender cuánto esfuerzo le cuesta a una persona mantenerse informada, incluso si se entera de todos los cambios. Publicaremos también resultados nulos o desfavorables cuando corresponda.
+
+Se mantienen los textos originales de los cinco documentos de [la versión exploratoria 0.1](https://github.com/julietaansola/Te-llaman/tree/7976127fe48a8b0cdede28670d69ff1bb8958bf1/research). El traslado del repositorio no constituye una revisión del instrumento.
+
+## 2026-12-29 · Diseño exploratorio v0.1
+
+Se documentaron la pregunta, seis fuentes comentadas, una guía de entrevista, el AMB-Q y el plan de medición para una simulación de embarque. El siguiente paso es revisar si se entienden los ítems. Aún no hay resultados de eficacia.

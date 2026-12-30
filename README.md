@@ -1,1 +1,44 @@
-# Te-llaman-research
+# Te llaman Research
+
+**Hearing accessibility & cognitive effort** · [Español](https://julietaansola.github.io/Te-llaman-research/) · [English](https://julietaansola.github.io/Te-llaman-research/en.html)
+
+Can a personal alert reduce mental effort, worry about missing announcements and reliance on others during a wait? This exploratory project includes a proposed simulation and Spanish-language research materials. There is no open recruitment or evidence of efficacy yet.
+
+> Accessibility is not only about receiving information. It is about being free from the constant effort of not missing it.
+
+**Versión 0.1 · 29 de diciembre de 2026 · Diseño exploratorio**
+
+Una persona puede enterarse de todos los anuncios y aun así pasar toda la espera mirando una pantalla. Queremos entender qué actividades deja de hacer, qué apoyos elige y cuándo puede confiar en ellos.
+
+## Recorrido de lectura
+
+1. [Qué sabemos](protocols/evidencia.md). Seis fuentes, sus límites y las preguntas que siguen abiertas.
+2. [Qué queremos comprobar](protocols/hipotesis.md). Comparación en una sala de embarque simulada.
+3. [Cómo escuchar experiencias](protocols/entrevista.md). Consentimiento y guía para entrevistas por escrito o en una conversación accesible.
+4. [AMB-Q v0.1](protocols/amb-q.md). Ocho preguntas exploratorias sobre una espera pasada.
+5. [Cómo medir una simulación](protocols/metricas.md). Definiciones, comparación dentro de cada persona y ejemplo ficticio.
+
+La primera tarea es revisar la comprensión de las preguntas. La simulación queda para una etapa posterior. El [piloto institucional](https://github.com/julietaansola/Te-llaman/blob/main/docs/piloto.md) y las [pruebas sintéticas de voz](https://github.com/julietaansola/Te-llaman/blob/main/docs/benchmark-salas.md) responden otras preguntas. Ninguno valida el cuestionario.
+
+## Cómo colaborar
+
+Abrí un issue con el documento, la versión, el párrafo y una propuesta concreta. Para sumar una fuente indicá población, método, resultado, limitación y enlace estable. Para cambiar una pregunta, explicá qué interpretación alternativa encontraste y usá un ejemplo ficticio. Conservá versiones previas y documentá los cambios antes de comparar respuestas.
+
+**En este repositorio público solo van materiales en blanco, ejemplos inventados y referencias.** Mantené fuera de Git, issues y PR todo contacto, consentimiento, código de participante, respuesta, cita y registro de sesiones. El sitio es informativo. No hay convocatoria abierta ni resultados de eficacia.
+
+## Hoja de ruta
+
+- [x] Describir la evidencia y proponer un protocolo inicial.
+- [ ] Revisar la comprensión del AMB-Q, sobre todo Q1 frente a Q8 y la interpretación de Q6. Documentar cualquier nueva versión antes de comparar respuestas.
+- [ ] Ensayar la simulación con eventos ficticios y comprobar el registro de fallas, demoras y respuestas.
+- [ ] Revisar las condiciones éticas, el consentimiento y el resguardo de datos antes de iniciar un estudio con participantes.
+- [ ] Informar resultados agregados, incertidumbre, limitaciones y efectos adversos.
+
+[Diario de investigación](JOURNAL.md) · [Repositorio del producto](https://github.com/julietaansola/Te-llaman)
+
+## Sitio estático
+
+GitHub Pages sirve únicamente la carpeta `docs/` de `main`. El sitio no usa JavaScript, formularios, fuentes externas ni analítica. Para verlo localmente, ejecutá `python -m http.server 8765 --directory docs --bind 127.0.0.1` y abrí http://127.0.0.1:8765/.
+
+Para probarlo, instalá Playwright para Python y Chromium (`python -m pip install playwright && python -m playwright install chromium`). Ejecutá `python tests/site.py`. Podés usar un navegador instalado indicando la ruta con la variable `CHROMIUM`.
+
