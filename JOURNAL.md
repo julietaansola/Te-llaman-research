@@ -29,3 +29,9 @@ La selección fue narrativa y la redacción contó con asistencia de IA. Pendien
 [TLR-003 v0.1](research/TLR-003-amb-framework.md) acota la definición de TLR-001. Se distingue el esfuerzo de seguir pendiente de la comprensión de un mensaje y de la búsqueda posterior de confirmación. Una misma acción puede cumplir varias funciones. Los ejemplos son ficticios y las figuras son propuestas conceptuales.
 
 Se incorporan Strand y colaboradores (REF-012) y Koslov y colaboradores (REF-013) como antecedentes indirectos. El texto considera que la atención sostenida u otros conceptos existentes podrían explicar la experiencia. P1 retoma H1 y P2–P4 requieren diseños futuros. Se conservan protocolos e instrumentos, sin puntuación global ni validación del AMB-Q. Borrador asistido por IA, pendiente de revisión de la responsable.
+
+## 2026-12-30 · Lectura de la autora · TLR-001 a TLR-003
+
+La autora leyó los tres documentos y está de acuerdo con ellos en esta etapa. Pasan a figurar como versión inicial revisada por la autora, con la investigación en curso. Se mantiene la aclaración sobre la asistencia de IA en la redacción. Las entradas anteriores conservan el estado que tenían en su fecha.
+
+Solo cambia la línea de estado. El contenido, la versión v0.1, los protocolos y los instrumentos quedan iguales. Esta lectura no equivale a una revisión por pares ni valida AMB o el AMB-Q. Los documentos de trabajo 01 y 02 y las fichas bibliográficas mantienen su estado.

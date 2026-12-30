@@ -2,7 +2,7 @@
 
 TLR-001 · Julieta Ansola Berreaute · Te llaman Research · Working paper v0.1 · 30 December 2026
 
-Conceptual proposal for discussion. AI-assisted draft awaiting author review. No peer review, participant data or product evaluation.
+Conceptual proposal for discussion. Initial version reviewed by the author; research ongoing. Drafted with AI assistance. No peer review, participant data or product evaluation.
 
 ## Resumen
 
