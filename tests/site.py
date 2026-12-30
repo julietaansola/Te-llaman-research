@@ -21,11 +21,17 @@ for md in [*root.glob("*.md"), *root.glob("protocols/*.md")]:
 renderer = runpy.run_path(str(root / "scripts/render_tlr002.py"))
 for name, destination in renderer["PAPERS"].items():
     assert renderer["render"](name) == destination.read_text()
+with (docs / "trust-matrix.csv").open(encoding="utf-8", newline="") as source:
+    cases = list(csv.DictReader(source))
+assert [row["Caso"].split()[0] for row in cases] == [f"S{i:02}" for i in range(1, 12)]
+assert all(len(row) == 7 and all(row.values()) for row in cases)
+for correct, hidden in ((0, 2), (1, 3)):
+    assert cases[correct]["Texto de interfaz propuesto"] == cases[hidden]["Texto de interfaz propuesto"]
 library = (docs / "library.html").read_text()
 bib = (root / "bibliography/references.bib").read_text()
 with (root / "bibliography/evidence-matrix.csv").open() as matrix:
     records = list(csv.DictReader(matrix))
-assert len(records) == len(set(row["ID"] for row in records)) == 15
+assert len(records) == len(set(row["ID"] for row in records)) == 17
 for row in records:
     key = row["ID"]
     note = (root / "bibliography/reviews" / (key + ".md")).read_text()
@@ -78,19 +84,26 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
-            for route, lang, count in (("library", "es", 13), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1)):
+            for route, lang, count in (("library", "es", 15), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1)):
                 page.goto(origin + home)
                 page.locator(f'a[href="./{route}.html"]').click()
                 assert page.locator("html").get_attribute("lang") == lang
                 assert page.locator("main h1").count() == 1
-                if route in ("amb-framework", "cognitive-autonomy"):
+                if route in ("amb-framework", "cognitive-autonomy", "trust-in-silence"):
                     assert page.locator('article p[lang="es"]').count() == 3
                     assert page.locator("figure figcaption").count() == 2
                     for figure in page.locator("figure").all():
                         assert figure.locator("ol li").count() == 4
                     for link in page.locator('a[href^="#"]').all():
                         assert page.locator(link.get_attribute("href")).count() == 1
-                    assert page.locator('article a[href^="https://doi.org/"]').count() == 6
+                    expected = 4 if route == "trust-in-silence" else 6
+                    assert page.locator('article a[href^="https://doi.org/"]').count() == expected
+                if route == "trust-in-silence":
+                    assert page.locator('#matrix[lang="es"] summary').count() == 11
+                    assert page.locator('#matrix a[download][href="./trust-matrix.csv"]').count() == 1
+                    for summary in page.locator("#matrix summary").all():
+                        summary.press("Enter")
+                    assert page.locator("#matrix details[open] dd").count() == 66
                 if route == "waiting-to-be-called":
                     assert page.locator('article p[lang="es"]').count() == 2
                     for link in page.locator('a[href^="#"]').all():

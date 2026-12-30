@@ -75,3 +75,9 @@ Modelo provisional con dos figuras y cuatro predicciones. Solo P1 corresponde di
 [TLR-004 · Functional Independence Does Not Necessarily Imply Cognitive Independence](research/TLR-004-cognitive-autonomy.md) · [Versión web](docs/cognitive-autonomy.html) · [Biblioteca](bibliography/evidence-register.md)
 
 Dos figuras y tres predicciones sobre el acceso directo, la posibilidad de delegar y la libertad de dirigir la atención durante la espera. Regenerar TLR-002 a TLR-004 con `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.
+
+## Sprint 05 · Confianza en el silencio
+
+[TLR-005 · When Silence Can Be Trusted](research/TLR-005-trust-in-silence.md) · [Versión web](docs/trust-in-silence.html) · [Matriz de confianza y fiabilidad](docs/trust-matrix.csv)
+
+La matriz contiene once situaciones ficticias para diseñar una simulación, con textos de interfaz y medidas candidatas. S03 y S04 reproducen fallos deliberados solo para el simulador. Editar el CSV y ejecutar `python scripts/render_tlr002.py` para regenerar las páginas TLR-002 a TLR-005. Verificar con `python tests/site.py`.
