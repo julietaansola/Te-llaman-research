@@ -13,3 +13,7 @@ Se documentaron la pregunta, seis fuentes comentadas, una guía de entrevista, e
 ## 2026-12-30 · Documentos de trabajo 01 y 02
 
 La serie comienza con una síntesis narrativa y una nota de métodos. Los antecedentes de escucha, memoria prospectiva y alertas accesibles motivan preguntas distintas. El primer texto delimita la analogía con la espera. El segundo explica cómo interpretar por separado entrega, respuesta y esfuerzo. Ambos son borradores v0.1 preparados con asistencia de IA para búsqueda y redacción, pendientes de revisión humana. No se modificaron los instrumentos ni se incorporaron datos de participantes.
+
+## 2026-12-30 · Sprint 01B
+
+[Registro de evidencia](bibliography/evidence-register.md) y [TLR-001](research/TLR-001-beyond-hearing.md). Se revisaron seis obras completas. La adenda de Alhanbali se distingue del artículo. Danful y Dixon quedan pendientes por acceso y fuera de la síntesis. La revisión interna anterior orientó la selección y no cuenta como evidencia independiente. Borrador asistido por IA pendiente de lectura humana. Se preservan instrumentos y documentos anteriores. La dificultad para oír un llamado no permite estimar turnos perdidos. AMB sigue siendo una hipótesis y la eficacia de las alertas está por evaluar.

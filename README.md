@@ -51,3 +51,9 @@ Textos de discusión en español con resumen en inglés. Cada documento distingu
 2. [¿Menos esfuerzo o una pantalla más?](docs/papers/02-evaluar-alertas.pdf) · Comentario metodológico del protocolo de embarque.
 
 Para una revisión, mantené alineados el HTML, el PDF y los resúmenes de las dos portadas. Conservá la versión citada del protocolo y registrá los cambios en el diario.
+
+## Sprint 01B · Lectura crítica
+
+[Biblioteca y matriz](bibliography/evidence-register.md) · [Beyond Hearing](research/TLR-001-beyond-hearing.md) · [Biblioteca web](docs/library.html)
+
+Seis textos completos y dos resúmenes pendientes. Documento conceptual sin resultados propios.

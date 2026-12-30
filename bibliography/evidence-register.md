@@ -1,67 +1,53 @@
-# Scientific library — draft evidence register
+# Biblioteca científica · Sprint 01B
 
-Version 0.1 · 2026-12-30. Candidate records from the approved editorial plan. Full-text appraisal and fresh metadata audit are pending; do not treat these notes as final evidence extraction.
+30 de diciembre de 2026 · Seis lecturas de texto completo y dos fichas provisionales. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-## REF-001 — Hearing Impairment and Cognitive Energy: The Framework for Understanding Effortful Listening (FUEL)
+[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [Documento de trabajo](../research/TLR-001-beyond-hearing.md)
 
-Pichora-Fuller et al. (2016). [DOI](https://doi.org/10.1097/AUD.0000000000000312) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27355771/)
+## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
-Conceptual framework; distinguishes effort from task demand and motivation. Not a test of public announcement monitoring.
+Hearing Impairment and Cognitive Energy: The Framework for Understanding Effortful Listening (FUEL)
 
-**Status:** candidate; full-text appraisal pending.
+Texto completo · Indirecta. Separar esfuerzo durante el mensaje de vigilancia entre mensajes. Preguntar si la persona desistió antes de interpretar una puntuación baja.
 
-## REF-002 — Self-Reported Listening-Related Effort and Fatigue in Hearing-Impaired Adults
+## [REF-002 · Alhanbali et al. (2017)](reviews/REF-002.md)
 
-Alhanbali et al. (2017). [DOI](https://doi.org/10.1097/AUD.0000000000000361) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/27541332/)
+Self-Reported Listening-Related Effort and Fatigue in Hearing-Impaired Adults
 
-Comparative self-report study; effort and fatigue should be assessed separately. Cross-sectional self-report cannot establish causality.
+Texto completo · Indirecta. Medir por separado esfuerzo y cansancio. La FAS general no permite atribuir fatiga a una espera breve. No se incorporan resultados de los otros estudios de la tesis.
 
-**Status:** candidate; full-text appraisal pending.
+## [REF-003 · Shoham et al. (2019)](reviews/REF-003.md)
 
-## REF-003 — Prevalence of anxiety disorders and symptoms in people with hearing impairment: a systematic review
+Prevalence of anxiety disorders and symptoms in people with hearing impairment: a systematic review
 
-Shoham et al. (2019). [DOI](https://doi.org/10.1007/s00127-018-1638-3) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/30547211/)
+Texto completo · Indirecta. Preguntar por preocupación ante el próximo cambio en un intervalo definido. Evitar inferencias diagnósticas o causales.
 
-Systematic review of anxiety and hearing impairment; does not isolate anticipatory anxiety in public waiting.
+## [REF-004 · Holman et al. (2021)](reviews/REF-004.md)
 
-**Status:** candidate; full-text appraisal pending.
+Can listening-related fatigue influence well-being? Examining associations between hearing loss, fatigue, activity levels and well-being
 
-## REF-004 — Can listening-related fatigue influence well-being? Examining associations between hearing loss, fatigue, activity levels and well-being
+Texto completo · Indirecta. Registrar por separado si se inicia, interrumpe o abandona una tarea elegida. La ausencia de lectura admite otras explicaciones.
 
-Holman et al. (2021). [DOI](https://doi.org/10.1080/14992027.2020.1853261) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/33390065/)
+## [REF-005 · Stevens et al. (2019)](reviews/REF-005.md)
 
-Review of relationships between fatigue, activity and well-being; activity restriction may complicate interpretation of fatigue.
+Communication and Healthcare: Self-Reports of People with Hearing Loss in Primary Care Settings
 
-**Status:** candidate; full-text appraisal pending.
+Texto completo · Directa para la dificultad al oír el llamado clínico, indirecta para la vigilancia. Separar detección, comprensión y respuesta correcta. No extrapolar el porcentaje a pasajeros.
 
-## REF-005 — Communication and Healthcare: Self-Reports of People with Hearing Loss in Primary Care Settings
+## [REF-006 · Danful et al. (2026)](reviews/REF-006.md)
 
-Stevens et al. (2019). [DOI](https://doi.org/10.1080/07317115.2018.1453908) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/29702039/)
+Barriers and facilitators to air travel among adults with hearing loss: a scoping review
 
-Survey of communication barriers including name calling in waiting rooms. Selection and self-report limit generalization.
+Solo resumen · pendiente de texto completo · Directa por contexto. Pendiente distinguir experiencias del viaje completo de las referidas específicamente a la espera de embarque.
 
-**Status:** candidate; full-text appraisal pending.
+## [REF-007 · Gilbert et al. (2020)](reviews/REF-007.md)
 
-## REF-006 — Barriers and facilitators to air travel among adults with hearing loss: a scoping review
+Optimal use of reminders: Metacognition, effort, and cognitive offloading
 
-Danful et al. (2026). [DOI](https://doi.org/10.1080/14992027.2025.2578659) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/41196809/)
+Texto completo · Indirecta. Medir confianza, uso y desempeño por separado. Evitar clasificar como irracional una segunda comprobación sin conocer el costo de equivocarse.
 
-Scoping review of travel barriers and facilitators; does not establish effectiveness of personal alerts.
+## [REF-008 · Dixon et al. (2007)](reviews/REF-008.md)
 
-**Status:** candidate; full-text appraisal pending.
+On the independence of compliance and reliance: are automation false alarms worse than misses?
 
-## REF-007 — Optimal Use of Reminders: Metacognition, Effort, and Cognitive Offloading
-
-Gilbert et al. (2020). [DOI](https://doi.org/10.1037/xge0000652) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/31448938/)
-
-Experimental reminder use; indirect evidence for delegation, not a DHH public-space intervention.
-
-**Status:** candidate; full-text appraisal pending.
-
-## REF-008 — On the Independence of Compliance and Reliance: Are Automation False Alarms Worse Than Misses?
-
-Dixon et al. (2007). [DOI](https://doi.org/10.1518/001872007X215656) · [PubMed](https://pubmed.ncbi.nlm.nih.gov/17702209/)
-
-Automation reliability research; distinguishes reliance and compliance. Transfer to accessible alerts requires testing.
-
-**Status:** candidate; full-text appraisal pending.
+Solo resumen · pendiente de texto completo · Indirecta. Queda por examinar si el patrón se reproduce en otros contextos. No jerarquizar fallos en aviación con esta comparación.
