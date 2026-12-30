@@ -1,0 +1,18 @@
+main {width:min(89%, 40rem);margin:3.5rem auto 5rem}
+h1 {font-size:clamp(2.4rem, 6vw, 3.9rem)}
+h2 {font-size:clamp(1.65rem,4vw,2rem);color:var(--sea);margin:1.6em 0 .6em}
+main p:not(.kicker,.status),details p {font:1.17rem/1.59 var(--serif)}
+main .sub {color:var(--sea)}
+.status {border-top:1px solid var(--line);padding-top:1rem;font-size:.9rem;color:var(--muted);margin:2rem 0 0}
+details {margin-top:1.4rem;border-top:1px solid var(--line)}
+.example {padding:1.1rem;background:#e4efe8;border-left:3px solid var(--sea)}
+ol {padding-left:1.5rem;font-size:.95rem}
+li {padding:.55rem .25rem;overflow-wrap:anywhere;scroll-margin-top:1rem}
+li:target {background:#e4efe8}
+@media print {
+  header,.skip,main>p:last-child {display:none}
+  main {width:100%;margin:0}
+  h2 {break-after:avoid}
+  li,.example {break-inside:avoid}
+  main p:not(.kicker,.status),details p {font-size:12pt}
+}

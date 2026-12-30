@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>¿Menos esfuerzo o una pantalla más? · Te llaman Research</title>
+  <meta name="description" content="Una alerta puede aparecer en el celular y pasar inadvertida. También puede funcionar a tiempo a costa de interrumpir la lectura. Este documento explica cómo distinguir entrega, respuesta y esfuerzo en la simulación de embarque propuesta. Describe decisiones de análisis de la versión 0.1 y un ejemplo ficticio. La eficacia de la intervención sigue abierta.">
+  <link rel="canonical" href="https://julietaansola.github.io/Te-llaman-research/papers/02-evaluar-alertas.html">
+  <link rel="icon" href="../mark.svg">
+  <link rel="stylesheet" href="../research.css">
+  <link rel="stylesheet" href="paper.css">
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header><div class="wrap">
+    <a class="brand" href="../"><img src="../mark.svg" alt="">Te llaman <i>Research</i></a>
+    <nav aria-label="Documento">
+      <a href="../#documentos">Documentos</a>
+      <a href="#referencias">Referencias</a>
+      <a href="./02-evaluar-alertas.pdf">PDF · 3 páginas</a>
+    </nav>
+  </div></header>
+  <main id="contenido" tabindex="-1">
+    <p class="kicker">Documento de trabajo 02 · Métodos · Protocolo comentado</p>
+    <h1>¿Menos esfuerzo o una pantalla más?</h1>
+    <p class="sub">Cómo evaluar una alerta personal en una espera simulada</p>
+    <p class="status">Te llaman Research · 30 de diciembre de 2026 · v0.1<br>Borrador sin revisión por pares</p>
+    <h2>Resumen</h2>
+    <p>Una alerta puede aparecer en el celular y pasar inadvertida. También puede funcionar a tiempo a costa de interrumpir la lectura. Este documento explica cómo distinguir entrega, respuesta y esfuerzo en la simulación de embarque propuesta. Describe decisiones de análisis de la versión 0.1 y un ejemplo ficticio. La eficacia de la intervención sigue abierta.</p>
+    <details lang="en" id="abstract">
+      <summary>Abstract · Less effort or one more screen to watch?</summary>
+      <p>A scheduled alert can reach a phone without reaching the person in time. This methods note separates technical delivery, recognition of a change and perceived effort. It explains the paired comparison, presents a fictional example and identifies patterns that would challenge a claim of benefit.</p>
+    </details>
+    <h2>1. Qué cambia al agregar un aviso</h2>
+    <p>La comparación principal enfrenta dos condiciones para la misma persona. En A siguen disponibles el tablero, los anuncios y los apoyos habituales. En B se agrega una alerta visual personal con vibración cuando el dispositivo lo permite. Cada bloque dura diez minutos e incluye tres cambios relevantes y tres distractores. El simulador conoce el momento de cada evento. Así podemos estudiar qué hace la persona con el aviso sin depender de que un micrófono entienda al altavoz <a href="#ref-1">[1]</a>.</p>
+    <p>En un estudio cualitativo con 16 personas sordas o con hipoacusia, Goodman y colaboradores exploraron señales visuales y vibratorias en relojes inteligentes. Al probarlas en distintos entornos, algunas personas pidieron poder filtrar sonidos y limitar las vibraciones. También surgieron dudas sobre la distracción y la confianza <a href="#ref-2">[2]</a>.</p>
+    <p>En otro experimento, Stothart y colaboradores observaron que una notificación podía interferir con una tarea de atención aun sin tocar el teléfono <a href="#ref-3">[3]</a>. Una alerta de embarque que la persona desea recibir tiene otra finalidad. Por eso interesa distinguir una interrupción útil de una consulta provocada por dudas sobre si el sistema sigue funcionando.</p>
+    <h2>2. Tres preguntas para cada bloque</h2>
+    <p>¿Apareció el aviso? En B se compara la hora del evento programado con la aparición visible del aviso correcto. Si falta el registro de pantalla, el estado queda como desconocido. Una solicitud aceptada por el servidor es insuficiente para clasificarla como entrega visible <a href="#ref-1">[1]</a>.</p>
+    <p>¿La persona identificó el cambio? En cada condición se registra cuándo indica correctamente qué cambió en su vuelo. El protocolo propone una ventana de 30 segundos, inclusive. Las respuestas posteriores se informan aparte. Solo cuentan en el denominador los eventos relevantes cuya ventana pudo observarse completa. El límite es una convención del ensayo, sin valor operativo para vuelos <a href="#ref-1">[1]</a>.</p>
+    <p>¿Cuánto esfuerzo le costó? Al terminar cada bloque se pregunta cuánto esfuerzo mental llevó estar pendiente, de 0 a 10. La preocupación, la necesidad de ayuda y la confianza se describen por separado. En un estudio con 116 personas de 55 a 85 años, Alhanbali y colaboradores hallaron asociaciones débiles o no significativas entre varias medidas de esfuerzo de escucha <a href="#ref-4">[4]</a>. Aquí evitamos suponer que una mirada al tablero equivale a una unidad de esfuerzo.</p>
+    <h2>3. Cómo leer una diferencia</h2>
+    <p>Para cada par completo se resta el esfuerzo en A al esfuerzo en B. Una diferencia negativa indica menor esfuerzo declarado con la alerta. El resumen principal será la mediana de las diferencias individuales. Se mostrarán también el rango, las diferencias negativas, nulas y positivas, los pares disponibles y los datos faltantes. Alternar AB y BA permite explorar efectos del orden <a href="#ref-1">[1]</a>.</p>
+    <p class="example">Ejemplo ficticio · Una persona puntúa 7 en A y 4 en B. La diferencia es −3. En A identifica los tres cambios a tiempo. En B se ven los tres avisos, pero solo identifica dos en plazo. Hay 0/3 omisiones técnicas y 1/3 omisiones de respuesta en B. El primer paso es revisar el evento perdido.</p>
+    <p>Una pausa en la lectura puede incluir varias miradas. Se contarán por separado las pausas y las consultas a cada pantalla por diez minutos observados. Si la persona nunca empezó a leer, la tasa de interrupciones queda sin evaluar. Asignar un cero convertiría una posible dificultad para empezar en una aparente ventaja.</p>
+    <h2>4. Qué puede aportar el AMB-Q</h2>
+    <p>El AMB-Q v0.1 pregunta por la última espera de embarque dentro de los seis meses previos. Describe una experiencia recordada. La pregunta de esfuerzo al final de cada bloque se refiere a lo que acaba de suceder en la simulación. Cada instrumento tiene su propio período de referencia y sus respuestas se analizan por separado <a href="#ref-1">[1]</a> <a href="#ref-5">[5]</a>.</p>
+    <p>Como orientación para revisar las preguntas, tomamos de COSMIN la relevancia, la cobertura del contenido y la comprensión <a href="#ref-6">[6]</a>. En la próxima revisión interesa saber si la persona distingue tener dificultades para concentrarse de seguir pensando en los anuncios. También importa qué entiende por necesitar ayuda cuando viaja sola. El AMB-Q es exploratorio, sin puntuación total ni puntos de corte validados.</p>
+    <h2>5. Cuándo revisar la propuesta</h2>
+    <p>Una mediana igual o mayor que cero no respaldaría la hipótesis principal en esa muestra. Una mediana negativa con más omisiones exigiría revisar los eventos. Menos consultas al tablero junto con más consultas al teléfono motivaría preguntar qué cambió para la persona. El ensayo de factibilidad sirve para decidir qué ajustar antes de evaluar eficacia.</p>
+    <h2 id="referencias">Referencias</h2>
+    <ol>
+      <li id="ref-1">Te llaman Research (2026). Plan de medición. Simulación propuesta, v0.1. <a href="https://github.com/julietaansola/Te-llaman-research/blob/b4d688a138e445acbf458680c98e65255d818070/protocols/metricas.md">Protocolo</a></li>
+      <li id="ref-2">Goodman, S., Kirchner, S., Guttman, R., Jain, D., Froehlich, J. E., &amp; Findlater, L. (2020). Evaluating Smartwatch-based Sound Feedback for Deaf and Hard-of-hearing Users Across Contexts. Proceedings of CHI 2020. <a href="https://doi.org/10.1145/3313831.3376406">10.1145/3313831.3376406</a></li>
+      <li id="ref-3">Stothart, C., Mitchum, A., &amp; Yehnert, C. (2015). The attentional cost of receiving a cell phone notification. Journal of Experimental Psychology: Human Perception and Performance, 41(4), 893–897. <a href="https://doi.org/10.1037/xhp0000100">10.1037/xhp0000100</a></li>
+      <li id="ref-4">Alhanbali, S., Dawes, P., Millman, R. E., &amp; Munro, K. J. (2019). Measures of Listening Effort Are Multidimensional. Ear and Hearing, 40(5), 1084–1097. <a href="https://doi.org/10.1097/AUD.0000000000000697">10.1097/AUD.0000000000000697</a></li>
+      <li id="ref-5">Te llaman Research (2026). AMB-Q v0.1. La experiencia de esperar. Cuestionario exploratorio. <a href="https://github.com/julietaansola/Te-llaman-research/blob/b4d688a138e445acbf458680c98e65255d818070/protocols/amb-q.md">Instrumento</a></li>
+      <li id="ref-6">Terwee, C. B., et al. (2018). COSMIN methodology for evaluating the content validity of patient-reported outcome measures: A Delphi study. Quality of Life Research, 27(5), 1159–1170. <a href="https://doi.org/10.1007/s11136-018-1829-0">10.1007/s11136-018-1829-0</a></li>
+    </ol>
+    <p class="status">Cita sugerida</p>
+    <p>Te llaman Research (2026). <cite>¿Menos esfuerzo o una pantalla más?. Cómo evaluar una alerta personal en una espera simulada</cite>. Documento de trabajo 02, v0.1. <a href="https://julietaansola.github.io/Te-llaman-research/papers/02-evaluar-alertas.html">Enlace permanente</a>.</p>
+    <p><a href="../#documentos">← Volver a los documentos</a></p>
+  </main>
+</body>
+</html>

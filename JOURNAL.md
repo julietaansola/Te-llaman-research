@@ -9,3 +9,7 @@ Se mantienen los textos originales de los cinco documentos de [la versión explo
 ## 2026-12-29 · Diseño exploratorio v0.1
 
 Se documentaron la pregunta, seis fuentes comentadas, una guía de entrevista, el AMB-Q y el plan de medición para una simulación de embarque. El siguiente paso es revisar si se entienden los ítems. Aún no hay resultados de eficacia.
+
+## 2026-12-30 · Documentos de trabajo 01 y 02
+
+La serie comienza con una síntesis narrativa y una nota de métodos. Los antecedentes de escucha, memoria prospectiva y alertas accesibles motivan preguntas distintas. El primer texto delimita la analogía con la espera. El segundo explica cómo interpretar por separado entrega, respuesta y esfuerzo. Ambos son borradores v0.1 preparados con asistencia de IA para búsqueda y redacción, pendientes de revisión humana. No se modificaron los instrumentos ni se incorporaron datos de participantes.
