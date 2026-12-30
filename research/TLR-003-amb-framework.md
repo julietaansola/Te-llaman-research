@@ -2,7 +2,7 @@
 
 TLR-003 · Julieta Ansola Berreaute · Te llaman Research · Conceptual paper v0.1 · 30 December 2026
 
-AI-assisted draft pending author review. Not peer reviewed. All examples are fictional. The figures represent proposals. No participant data or product results.
+Initial version reviewed by the author; research ongoing. Drafted with AI assistance. Not peer reviewed. All examples are fictional. The figures represent proposals. No participant data or product results.
 
 ## Resumen
 

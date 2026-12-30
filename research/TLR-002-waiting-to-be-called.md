@@ -2,7 +2,7 @@
 
 TLR-002 · Julieta Ansola Berreaute · Te llaman Research · Narrative review v0.1 · 30 December 2026
 
-AI-assisted working paper awaiting author review. Not peer reviewed. All scenarios are fictional. No original participant data or intervention results.
+Initial version reviewed by the author; research ongoing. Drafted with AI assistance. Not peer reviewed. All scenarios are fictional. No original participant data or intervention results.
 
 ## Resumen
 
