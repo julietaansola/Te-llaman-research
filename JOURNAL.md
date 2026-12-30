@@ -35,3 +35,11 @@ Se incorporan Strand y colaboradores (REF-012) y Koslov y colaboradores (REF-013
 La autora leyó los tres documentos y está de acuerdo con ellos en esta etapa. Pasan a figurar como versión inicial revisada por la autora, con la investigación en curso. Se mantiene la aclaración sobre la asistencia de IA en la redacción. Las entradas anteriores conservan el estado que tenían en su fecha.
 
 Solo cambia la línea de estado. El contenido, la versión v0.1, los protocolos y los instrumentos quedan iguales. Esta lectura no equivale a una revisión por pares ni valida AMB o el AMB-Q. Los documentos de trabajo 01 y 02 y las fichas bibliográficas mantienen su estado.
+
+## 2026-12-30 · Sprint 04 · Autonomía cognitiva
+
+[TLR-004 v0.1](research/TLR-004-cognitive-autonomy.md) distingue completar una acción, acceder a la información sin intermediación obligatoria y poder elegir o modificar el reparto de la atención. Los ejemplos son ficticios. Las tres predicciones requieren evaluación futura. H3 y Q6 por sí solas no permiten inferir autonomía. No se modifican protocolos, instrumentos ni trabajos revisados por la autora.
+
+Se incorporan Smith y colaboradores (REF-014) y Bertschi y colaboradores (REF-015). La evidencia sobre apoyo y relaciones no prueba un efecto en aeropuertos. Danful (REF-006) continúa fuera de la síntesis por acceso parcial. Redacción asistida por IA, pendiente de lectura de la autora y sin revisión por pares.
+
+El encabezado de TLR-004 se simplificó a «Research ongoing.» por decisión editorial. Los escenarios y figuras son ficticios. El artículo no presenta datos de participantes ni resultados de eficacia.

@@ -1,8 +1,8 @@
 # Biblioteca científica · Te llaman Research
 
-30 de diciembre de 2026 · Trece fichas. Nueve trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
+30 de diciembre de 2026 · Quince fichas. Once trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Lectura asistida por IA, pendiente de revisión humana. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md)
+[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md)
 
 ## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
@@ -81,3 +81,15 @@ Artículo metodológico · texto completo · Indirecta. Comparar AMB con explica
 Distinct monitoring strategies underlie costs and performance in prospective memory
 
 Artículo experimental · texto completo · Indirecta. Separar estrategia, desempeño y esfuerzo percibido. El protocolo actual no requiere seguimiento ocular.
+
+## [REF-014 · Smith et al. (2024)](reviews/REF-014.md)
+
+‘The burden is very much on yourself’: A qualitative study to understand the illness and treatment burden of hearing loss across the life course
+
+Artículo cualitativo · texto completo · Directa para las barreras en recepción e indirecta para la autonomía durante la espera. Distinguir apoyo disponible, elegido y necesario.
+
+## [REF-015 · Bertschi et al. (2021)](reviews/REF-015.md)
+
+Disability as an Interpersonal Experience: A Systematic Review on Dyadic Challenges and Dyadic Coping When One Partner Has a Chronic Physical or Sensory Impairment
+
+Revisión sistemática · texto completo · Indirecta. Examinar las preferencias y la carga de cada integrante sin equiparar ayuda con pérdida de autonomía ni extrapolar a cualquier acompañante.
