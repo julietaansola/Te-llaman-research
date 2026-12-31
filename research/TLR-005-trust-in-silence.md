@@ -1,6 +1,6 @@
 # When Silence Can Be Trusted
 
-TLR-005 · Julieta Ansola Berreaute · Te llaman Research · Hypothesis paper v0.1 · 30 December 2026
+TLR-005 · Julieta Ansola Berreaute · Te llaman Research · Hypothesis paper v0.1.1 · 31 December 2026
 
 Research ongoing.
 
@@ -16,7 +16,7 @@ La matriz que acompaña este trabajo propone situaciones ficticias para una simu
 
 Imagine a passenger who has agreed to receive gate updates. The phone stays quiet while a group nearby starts moving. The group could belong to a different flight. The passenger's flight could have changed gates without the service receiving an update. A correct message could be waiting on a disconnected device. The phone could even have displayed the alert without the passenger noticing it.
 
-The passenger has one observation. The researcher needs several. Did an event occur? Did the service promise to cover it? Did the source report it? Did the device present the right instruction in time? Did the traveler understand what to do? Collapsing those questions into a single delivery rate makes it hard to identify where a remedy belongs.
+Would you go back to your book? A passenger who checks the board after a connection drops may understand the service perfectly. To interpret that glance, we need to reconstruct what the passenger could know at the time. Did an event occur? Did the service promise to cover it? Did the source report it? Did the device present the right instruction in time? Did the traveler understand what to do? Collapsing those questions into a single delivery rate makes it hard to identify where a remedy belongs.
 
 This paper asks what would justify directing attention elsewhere while waiting. TLR-003 described the effort of staying ready. TLR-004 examined whether people can choose who keeps track. Here we consider the evidence someone has for trusting an arrangement before the next message arrives.
 

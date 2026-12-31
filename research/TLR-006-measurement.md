@@ -1,6 +1,6 @@
 # Measuring Auditory Monitoring Burden in Public Spaces
 
-TLR-006 · Julieta Ansola Berreaute · Te llaman Research · Research protocol v0.1 · 30 December 2026
+TLR-006 · Julieta Ansola Berreaute · Te llaman Research · Research protocol v0.1.1 · 31 December 2026
 
 Research ongoing.
 
@@ -13,6 +13,8 @@ El contraste principal es la diferencia individual de esfuerzo percibido entre l
 El AMB-Q v0.1 aborda una espera pasada y se revisa por separado. Presentamos una guía de factibilidad, una auditoría por ítem y un ensayo de cálculo con casos inventados. El procedimiento no establece la validez del cuestionario ni la eficacia de una intervención.
 
 ## The question a successful response cannot answer
+
+Imagine reaching the right gate with a book in your bag. Did you finish a chapter, or did you decide it was safer to leave the book there? Counting interruptions alone gives a misleading answer when reading never began.
 
 Two travelers can both identify a gate change within ten seconds. One has been watching the board continuously. The other looked up from a book when a personal notice appeared. Their response times tell us little about how they spent the preceding minutes. Conversely, a person who stops monitoring may describe an easy wait and miss the instruction. A measurement plan needs both the experience of waiting and an independent record of relevant events.
 

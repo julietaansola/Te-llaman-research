@@ -89,3 +89,5 @@ Research ongoing.
 [TLR-006](research/TLR-006-measurement.md) · [Versión web](docs/measurement.html) · [Guía de factibilidad](research/pilot/README.md) · [Auditoría de Q1–Q8](research/pilot/audit.md) · [Diccionario](research/pilot/measures.csv) · [Guion ficticio](docs/gate-schedule.csv)
 
 Para comprobar el guion y las reglas de cálculo sin datos personales, ejecutar `python tests/pilot.py`. Regenerar TLR-002 a TLR-006 con `python scripts/render_tlr002.py` y verificar con `python tests/site.py`. No hay convocatoria ni resultados de eficacia.
+
+[Auditoría científica de los seis manuscritos · Sprint 07](research/audit-07.md)
