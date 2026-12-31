@@ -85,12 +85,29 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
-            for route, lang, count in (("library", "es", 17), ("beyond-hearing", "en", 6), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1), ("measurement", "en", 0)):
+            for route, lang, count in (("library", "es", 17), ("beyond-hearing", "en", 0), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1), ("measurement", "en", 0)):
                 page.goto(origin + home)
                 page.locator(f'a[href="./{route}.html"]').click()
                 assert page.locator("html").get_attribute("lang") == lang
                 assert page.locator("main h1").count() == 1
-                if route in ("amb-framework", "cognitive-autonomy", "trust-in-silence", "measurement"):
+                revised = {
+                    "beyond-hearing": (2, 9, 0),
+                    "waiting-to-be-called": (2, 3, 0),
+                    "amb-framework": (3, 9, 2),
+                    "cognitive-autonomy": (3, 6, 2),
+                }
+                if route in revised:
+                    paragraphs, dois, lists = revised[route]
+                    assert "v0.2" in page.locator("article p").first.inner_text()
+                    assert page.get_by_text("Research ongoing.", exact=True).count() == 1
+                    assert page.locator('article p[lang="es"]').count() == paragraphs
+                    assert page.locator('article a[href^="https://doi.org/"]').count() == dois
+                    assert page.locator("article ol").count() == lists
+                    for steps in page.locator("article ol").all():
+                        assert steps.locator("li").count() == 4
+                    for link in page.locator('a[href^="#"]').all():
+                        assert page.locator(link.get_attribute("href")).count() == 1
+                if route in ("trust-in-silence", "measurement"):
                     assert page.locator('article p[lang="es"]').count() == 3
                     assert page.locator("figure figcaption").count() == 2
                     for figure in page.locator("figure").all():
@@ -109,11 +126,6 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
                     for summary in page.locator("#matrix summary").all():
                         summary.press("Enter")
                     assert page.locator("#matrix details[open] dd").count() == 66
-                if route == "waiting-to-be-called":
-                    assert page.locator('article p[lang="es"]').count() == 2
-                    for link in page.locator('a[href^="#"]').all():
-                        assert page.locator(link.get_attribute("href")).count() == 1
-                    assert page.locator('article a[href^="https://doi.org/"]').count() == 4
                 assert page.locator('a[href^="https://pubmed.ncbi.nlm.nih.gov/"]').count() == count
                 assert not page.locator("script, iframe, form").count()
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")

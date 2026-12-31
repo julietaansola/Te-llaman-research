@@ -1,119 +1,115 @@
-# Beyond Hearing: The Hidden Cognitive Cost of Public Spaces
+# Beyond Hearing: Staying Ready for a Public Call
 
-TLR-001 · Julieta Ansola Berreaute · Te llaman Research · Working paper v0.1 · 30 December 2026
+TLR-001 · Julieta Ansola Berreaute · Te llaman Research · Working paper v0.2 · 30 December 2026
 
-Conceptual proposal for discussion. Initial version reviewed by the author; research ongoing. Drafted with AI assistance. No peer review, participant data or product evaluation.
+Research ongoing.
 
 ## Resumen
 
-Una persona puede enterarse de todos los cambios de puerta y aun así pasar la espera entera vigilando el tablero. Este trabajo propone estudiar el esfuerzo de mantenerse pendiente entre anuncios. Reúne seis textos sobre escucha, fatiga, ansiedad, actividad, comunicación clínica y recordatorios. El respaldo más cercano al problema procede de una encuesta sobre la dificultad de oír el propio nombre en salas de espera. Queda por probar si una alerta personal permite retomar otra actividad sin aumentar las omisiones. Proponemos distinguir el aviso que aparece en el dispositivo, la información que comprende la persona y el esfuerzo que le cuesta mantenerse informada. AMB es una hipótesis de trabajo y AMB-Q es exploratorio.
+Una persona puede enterarse de todos los cambios de puerta y aun así pasar la espera vigilando el tablero. Este trabajo propone estudiar el esfuerzo de mantenerse pendiente entre anuncios. La pregunta nace de mi experiencia con hipoacusia, como usuaria de audífono y de implante de transmisión ósea. Esa experiencia motiva el estudio. No estima cuántas personas viven lo mismo, y no representa a quienes usan lenguas de señas.
+
+El respaldo más cercano sigue siendo clínico: en una encuesta, más del 90 % informó dificultad a veces o a menudo para oír el propio nombre. Un informe de Action on Hearing Loss dice que 1 de cada 7 personas encuestadas perdió un turno porque no oyó el llamado. Ninguna de esas fuentes mide el esfuerzo entre anuncios, ni el efecto de una alerta personal. AMB queda como hipótesis de trabajo. AMB-Q sigue exploratorio.
+
+## Why this question
+
+I have hearing loss. I use a hearing aid and a bone-conduction implant. In waiting rooms and at gates, getting the message and being free to stop watching it have not been the same thing. A device can make speech more available and still leave the next call uncertain.
+
+That experience is the reason for this paper. It is not evidence of how common the experience is. It is also not the experience of people who use sign languages, or of people who do not use hearing devices. A study that starts from one person's wait still has to ask other people what they do, and it has to keep those groups apart.
 
 ## A successful wait can be expensive
 
-Imagine two passengers at the same fictional gate. Each notices the move to another concourse in time. One reads until a message arrives. The other keeps a page open, looks up whenever a group stands, and repeatedly finds the last sentence again. A record of boarding outcomes would treat both waits as successes. Even a test of announcement comprehension might give them identical scores. What observation would tell us whether either passenger was free to spend the interval as intended?
+Imagine two passengers at the same fictional gate. Each notices the move to another concourse in time. One reads until a message arrives. The other keeps a page open, looks up whenever a group stands, and finds the last sentence again. A record of boarding outcomes would treat both waits as successes. A test of announcement comprehension might give them the same score. What observation would tell us whether either passenger was free to spend the interval as intended?
 
-The example leaves several facts deliberately open. Looking up could be an enjoyable way to pass time. A passenger who closes a book may simply be tired. Someone who reads continuously might have abandoned the attempt to follow the flight. The meaning of an interruption depends on the activity the person wanted to pursue, the information available and what the person understood about the next update. A count of glances alone cannot settle the question.
+Looking up can be a comfortable way to pass the time. Closing a book can mean tiredness. Reading without interruption can mean that the person stopped trying to follow the flight. The meaning of a glance depends on the activity the person wanted, the information available, and what they understood about the next update.
 
-The guiding principle of Te llaman Research is a value judgment. “Accessibility is not only about receiving information. It is about being free from the constant effort of not missing it.” A research design should allow that an intervention might satisfy the first part while making the second harder. A phone could bring every change within reach while giving its owner one more place to check.
+The guiding principle of this project is a value judgment. Accessibility is not only about receiving information. It is about being free from the constant effort of not missing it. An intervention might satisfy the first part and make the second harder. A phone could bring every change within reach and still give its owner one more place to check.
 
 ## What the evidence can carry
 
-This targeted reading follows a predefined editorial selection of eight records. It covers six complete works, including an article reproduced in a thesis and two author manuscripts. The thesis addendum is considered separately where it clarifies the published comparison. Duplicate copies of a work count once. Two records available at abstract level remain in the library for follow-up and contribute no findings to this argument. The accompanying register identifies the version and location used for each appraisal.
+This reading follows the project register and adds sources that speak directly to a missed call or to the cost of staying ready. There was no exhaustive search, no double screening, and no pooled estimate. None of the sources below estimates the effect of a personal flight alert on effort between announcements. The airport remains a proposed test setting.
 
-Selection followed the questions of the project. There was no exhaustive database search, independent double screening, pooled effect estimate or formal grading of certainty for this paper. Some contributions offer mechanisms and others document experiences. Counting them as independent replications of a single claim would be misleading. In particular, none of the six directly estimates the effect of personal flight alerts on effort between announcements. The airport is a proposed test setting throughout.
+Stevens and colleagues (REF-005) surveyed people with hearing loss about primary care. They received 1,581 responses through the Hearing Loss Association of America. More than nine in ten respondents to the relevant question reported difficulty hearing their name called in the waiting room sometimes or often. The authors combined those two categories. Difficulty with directions to the clinic was reported by fewer than 40 percent. About 93 percent of respondents used amplification.
 
-## Start with the event people report
+A person who struggles to catch a name, asks for confirmation, and sees the clinician on time can still report difficulty. The survey does not say how many appointments were missed. Combining “sometimes” and “often” also hides the difference between occasional trouble and a recurrent obstacle. Recruitment through an advocacy organization limits transport to other groups, including people who use sign languages and people without hearing devices.
 
-Stevens and colleagues (REF-005) asked people with hearing loss about communication in primary care. Their survey received 1,581 responses through outreach by the Hearing Loss Association of America. In Figure 2, more than nine in ten respondents to the relevant question reported difficulty hearing their name called in the waiting room sometimes or often. Responses varied across situations. Difficulty with directions to the clinic was reported much less frequently. Context matters even within a single healthcare encounter.
+Action on Hearing Loss, in written evidence to a UK parliamentary committee, reported a different figure from its Access All Areas survey. One in seven respondents, 14 percent, had missed an appointment because they did not hear their name called in the waiting room. That is a report of a missed appointment in that survey. It is not a prevalence estimate for clinics in general, and it is not a measure of effort among people who did hear the call.
 
-The wording determines what can be inferred. A person who struggles to catch a name, asks for confirmation and sees the clinician on time can report difficulty. The survey does not tell us how many appointments were missed. Combining two frequency categories also obscures the distinction between occasional trouble and a recurrent obstacle. Some questions were unanswered, so the total number of survey returns should never be used to reconstruct an exact count for an individual item.
+Smith and colleagues (REF-014) interviewed 46 people aged 16 to 96 about living with hearing loss. While waiting for appointments, participants described not hearing the buzzer or their name. One participant described making a name sign so that she would not miss the appointment. The interviews locate part of the work in the way a service calls people. They do not estimate the effect of a notification system.
 
-About 93 percent of respondents used amplification. Recruitment through an advocacy organization may have reached people with particular experiences and resources. These features limit transport to other populations, including people who use sign languages and those without hearing devices. The finding gives a reason to examine the act of calling a name. It cannot supply a prevalence estimate for passengers at a gate.
-
-A useful next step is to break a call into observable stages. Was there an event? Did the channel present it? Did the person notice something? Could they establish that it concerned them and say what action was required? A single question about hearing the sound collapses several opportunities for failure. A follow-up about how the person resolved uncertainty may reveal work that a correct final response conceals.
+These three sources concern clinical waits. They give a reason to study the call, the missed turn, and the workaround. They do not show that a gate wait has the same cost.
 
 ## The interval between messages
 
-The Framework for Understanding Effortful Listening (REF-001) describes how cognitive capacity, demands and motivation shape the allocation of resources. Its account of attention gives us a vocabulary for distinguishing a sound that captures attention from a deliberate attempt to stay oriented toward a source. The same acoustic signal can arrive while a listener is concentrating on it or trying to complete another task. The cost of getting ready for the signal is an open empirical question.
+Listening effort and staying ready are different questions. Tun, McCoy and Wingfield (2009) found that listeners with mild-to-moderate hearing loss paid a larger cost on a secondary task while recalling spoken words, even when the words were presented loudly enough to be identified. That study concerns effort during listening. It does not measure a wait between announcements.
 
-Consider an announcement that ends with an unfamiliar gate identifier. Effort during the message may involve recovering the identifier from degraded speech. After the sound stops, a passenger could spend the next few minutes deciding whether the board has caught up. Improving the intelligibility of the original message might remove both difficulties. Alternatively, even a clearly understood message could leave uncertainty about how the next change will be communicated. These possibilities suggest different interventions.
+Smith (2003) studied a different cost. People holding a delayed intention responded more slowly on an ongoing task even on trials where the expected cue did not appear. The experiments used laboratory cues, not public calls. They do show that remaining ready for a future event can occupy capacity before the event arrives. That is the interval this project wants to study.
 
-We use Auditory Monitoring Burden (AMB) provisionally for the perceived work of remaining available for potentially relevant auditory information across a wait. This includes checking alternative channels when someone expects an important message to arrive by sound. The label describes the information problem that motivates the checks. It makes no assumption that the person listens continuously or that every visual check is burdensome.
+The Framework for Understanding Effortful Listening (REF-001) relates capacity, demand, and motivation. It gives a vocabulary for the difference between a sound that captures attention and a deliberate attempt to stay oriented. The framework does not establish a separate construct for public waits.
 
-The proposal needs a boundary. Reading a timetable once to decide where to go is ordinary information seeking. Returning to it repeatedly because an update might otherwise pass unnoticed is a candidate example. Even then, a participant may describe the checks as effortless and preferred. That response should count against an interpretation based solely on behavior. An account of the reason for checking is particularly useful when a device can serve both the reading task and the alert system.
+We use Auditory Monitoring Burden (AMB) provisionally for the perceived mental effort of staying ready, over a defined waiting interval, for personally relevant changes that might be conveyed by sound. Checking a board can be part of that task when the person expects the important message to arrive by sound, or when the board may lag behind the loudspeaker. The word “auditory” names the channel that may carry the change. It does not assume that the person is listening, and it does not describe the experience of someone for whom a spoken call was never an available channel. TLR-003 sets the narrower definition used from here on.
 
-FUEL also suggests a complication for interpreting low effort. A difficult situation can make further investment seem pointless. Someone who gives up could report spending little effort and detect fewer changes. An accessible method for confirming what changed is therefore essential to interpreting a reduction in reported work. This extension of the framework is a hypothesis for testing. The framework itself does not establish AMB as a distinct construct.
+Reading a timetable once is ordinary information seeking. Returning to it because an update might otherwise pass unnoticed is a candidate example. A participant may still describe those checks as easy and preferred. That answer counts. A count of glances cannot stand in for perceived effort.
 
-## Effort now and fatigue later
+A difficult situation can also make further effort seem pointless. Someone who gives up may report little effort and detect fewer changes. A lower effort score is interpretable only alongside missed updates and the person's account of the wait.
 
-Alhanbali and colleagues (REF-002) compared four groups of 50 adults. Hearing aid users, cochlear implant users and adults with single-sided deafness reported higher effort and fatigue than controls with good hearing. The authors used separate self-report scales for listening effort and general fatigue. Across groups, the Spearman correlation was 0.40. In the hearing aid group alone it was 0.20 and did not reach statistical significance.
+## Effort, worry, and the activity that never starts
 
-The pooled association may partly reflect group differences. A smaller subgroup also offers less precision. The difference between a significant pooled correlation and a nonsignificant subgroup correlation does not establish that the relationships differ. Both measures depend on self-report, and people who volunteer through different routes may differ in general health or activity. In the thesis addendum, the author specifically considers recruitment of controls through social groups and the restricted hearing-level analysis.
+Alhanbali and colleagues (REF-002) compared four groups of 50 adults. Across groups, reported listening effort and general fatigue correlated at 0.40. In the hearing-aid group alone the correlation was 0.20 and was not statistically significant. The project card attributes that subgroup figure to the thesis addendum. I have not re-opened that PDF for this revision, so the subgroup figure should be read with that limit. A pooled correlation and a nonsignificant subgroup correlation do not show that the relationships differ. A ten-minute simulation cannot use a general fatigue scale as a measure of tiredness during the wait.
 
-A brief simulated wait changes the time scale again. The general fatigue scale cannot tell us how tired a person became during ten minutes at a gate. Asking how hard it was to keep track immediately after the block gives a closer match to the proposed outcome. A future question about accumulated fatigue would require a baseline and longer observation, with attention to travel duration, rest and other demands. Calling either measure a substitute for the other would obscure when the cost arose.
+Shoham and colleagues (REF-003) reviewed 25 studies covering 17,135 people. Eight of ten comparisons reported higher anxiety prevalence among people with hearing impairment. The pattern was not universal. General anxiety is not the same as concern about the next call.
 
-## Worry needs a time and an object
+Holman and colleagues (REF-004) reviewed links among hearing loss, fatigue, activity, and well-being. Their searches yielded 66 studies across two activity questions. Findings on hearing devices and social activity were mixed. If a participant never opens the text they meant to read, the interruption rate is undefined. Zero interruptions would describe a wait that did not happen.
 
-Shoham and colleagues (REF-003) reviewed 25 studies covering 17,135 people with hearing impairment. Eight of ten studies with a comparison group reported higher anxiety prevalence among people with hearing impairment. The pattern was not universal. Measures, sampling and definitions varied. Symptoms assessed at one point and disorders assessed over a lifetime answer different questions, even when both are described under the heading of anxiety.
+Reading is a convenient task in a simulation. It is a narrow one. For some people, written text is itself effortful. Rest, conversation, and watching the room are legitimate ways to spend a wait.
 
-For a waiting study, the immediate object of concern matters. Worry about missing the next call may coexist with fear of flying, an unfamiliar building or uncertainty about a connection. A single general anxiety question could change for any of those reasons. A question anchored to the next announcement narrows the interpretation but still requires checking how respondents understand it. The review provides context for asking. It gives no expected effect size for that question.
+## What can be delegated, and what silence means
 
-Timing could separate two explanations. Concern might rise after a message that was heard but remained unclear. It might also persist during quiet periods because there is no way to tell whether the channel is current. Repeated prompts during the wait could themselves remind people to monitor. The initial protocol therefore collects a block-level report. A future timing study would need to assess how much its own prompts change the behavior under study.
+Gilbert and colleagues (REF-007) found that people used reminders more often than a laboratory reward model predicted. Beliefs about memory explained only part of that pattern. A gate change is different. The passenger cannot remember in advance which gate will be assigned. The service has to learn that something changed.
 
-## The activity that never starts
+A person can complete the journey and still spend attention they would rather use elsewhere. Asking for help can be a chosen arrangement. The question is whether the traveler can choose how support is given. A companion in a study needs separate consent, and essential assistance stays in place. The companion does not have to be a hearing person. That assumption would leave out a companion who shares the same access problem.
 
-Holman and colleagues (REF-004) examine links among hearing loss, fatigue, activity and well-being. Their focused searches yielded 66 studies across two activity questions. Evidence differed across domains, and findings on hearing devices and social activity were mixed. The proposed relationships in their diagram deserve testing individually. Associations between hearing status and activity cannot establish that fatigue caused a particular person to give up a task.
+In a fictional terminal, a quiet phone could mean that the gate stayed the same, that the feed stopped, or that an announcement fell outside the feed. A timestamp shows when a connection was last confirmed. It does not show that every spoken message was captured. We call the question of whether someone can interpret the absence of an alert “trust in silence.” A useful response to a known outage may be more checking.
 
-This distinction has an immediate consequence for observation. Imagine a participant who chooses to read but never opens the text. Recording zero interruptions would make this block appear exceptionally successful. Instead, the interruption rate is undefined. The observer should distinguish a task that never began from one that continued uninterrupted and one that was abandoned. The participant's explanation can help distinguish lack of interest from difficulty disengaging.
+Stothart, Mitchum and Yehnert (2015) found that phone notifications disrupted an attention task even when participants did not handle the phone. A personal alert can relieve one kind of watching and add another interruption. Fewer glances at the board, with more checks of the phone, may mean that monitoring changed place.
 
-Reading is a convenient standardized activity in a simulation. It is also a narrow choice. A person might prefer to rest, converse, work or watch the room. In a later field study, the ability to pursue a chosen activity could be more informative than the number of pages read. That outcome would need an accessible way to describe a preference without suggesting that productivity is the purpose of an accessible wait.
+## What the current test can and cannot ask
 
-## What can be delegated?
+The current simulation gives every condition an accessible board and a public announcement. Condition A is that baseline. Condition B adds a scheduled personal visual notice and vibration where available. Optional condition C adds a trusted companion, with separate consent. The blocks last ten minutes, with three relevant events and three distractors.
 
-Gilbert and colleagues (REF-007) studied decisions to use reminders in three prospective memory experiments. Participants could rely on memory or accept a cost to use an external aid. The researchers estimated a strategy based on performance and reward. Participants tended to use reminders more often than this benchmark predicted. Underconfidence in memory accounted for part of the pattern.
+That design can ask whether a scheduled alert changes reported effort in a dense fictional wait. It cannot decide whether AMB exists. If the board shows the same change at the same moment as the announcement, the sound adds no information that the board lacks. The contrast then compares watching a board with receiving a notice. People without hearing loss can find that difference too. Six events in ten minutes also leave little of the quiet interval the construct is about.
 
-The results resist a simple explanation based on confidence. In the second experiment, advice about the likely optimal strategy eliminated the bias in the advised group. In the third, participants still favored reminders even when they overestimated their memory. Incentives and other features differed between experiments. These results caution against predicting choices from confidence alone or assuming that advice will produce the same change in every environment.
+The current primary question asks how much mental effort it took to stay aware of the announcements. That answer can mix decoding, recovery, and staying ready. In condition B it also asks about announcements when attention may have moved to the phone. A later wording would ask about the effort of following changes by any channel, over a stated interval. That change is a proposal. The current instrument stays as it is until a separate revision.
 
-A flight update poses a different problem. A passenger cannot remember in advance which gate will be assigned. The external service must first learn that something has changed. A person who checks twice may be responding reasonably to uncertainty about coverage. The laboratory reward also leaves out the value of being able to rest. Describing an additional check as excessive would require knowing what the passenger believes is at stake and how well each channel works.
-
-We can ask whether someone can complete the journey independently and separately whether doing so occupies attention they would prefer to use elsewhere. Assistance from another person may be a valued choice. The relevant question is whether the traveler can choose how to receive support. A voluntary companion comparison must preserve any assistance essential to participation.
-
-## When silence is ambiguous
-
-In a fictional terminal, a quiet phone could mean the gate has stayed the same, the feed has stopped updating or an announcement was issued outside the feed. A timestamp can tell the user when a connection was last confirmed. It cannot establish that every spoken message was captured. A design that says exactly which events it covers gives a participant a basis for deciding whether another check is warranted.
-
-We call the question of whether someone can safely interpret the absence of an alert “trust in silence.” This is proposed language for discussion. To examine it later, one could vary the stated coverage and simulate a visible loss of connection, with explicit consent and no real flight at risk. A useful response to a known outage may be more checking. An indiscriminate reduction in checks would be a poor design objective.
-
-A personal alert can also move attention from the board to the phone. Counting only glances upward would miss that displacement. Checks prompted by an actual change should be separated from spontaneous checks for reassurance. A rise in prompted phone use could reflect successful delivery, while a rise in spontaneous checks might warrant asking whether the person understood how current the information was.
-
-## A test that could change our interpretation
-
-The proposed simulation uses an accessible board and a public announcement in every condition. Condition A provides the common baseline. B adds a personal visual notice and vibration where available, triggered by a scheduled event. Optional C adds a trusted hearing companion under separate consent. Essential supports remain available throughout. The arrangement tests scheduled notifications under controlled conditions. It cannot establish performance for speech recognition or live airport feeds.
-
-The protocol proposes ten-minute blocks with three relevant events and three distractors, variable intervals and counterbalanced order. A common accessible response method lets the participant identify the change. The main contrast is the median of individual differences in reported monitoring effort, B minus A, on a zero-to-ten scale. Paired observations, the range and the direction of individual changes should accompany the median. The retrospective AMB-Q remains separate and unvalidated.
-
-For each evaluable change, distinguish a correctly displayed alert from a correct response within the proposed thirty-second window. The window is a simulation convention. Unknown delivery status should remain unknown. Report late responses and omissions alongside latency among correct responses. Faster responses among a smaller set of successes could otherwise conceal lost events. Describe incomplete blocks and whether the order of conditions appears to matter.
-
-Imagine a reduction in effort accompanied by more missed changes. That combination would prompt investigation of disengagement, delivery and interpretation before any claim of benefit. Equal effort with more correct responses would suggest a gain in access without evidence of relief. Fewer board checks with more phone checks could indicate a change of channel. Lower effort with preserved recognition and fewer unwanted interruptions would justify a larger study, with uncertainty still attached to each outcome.
+The main contrast in the current protocol is the median of individual differences in reported effort, B minus A, on a zero-to-ten scale. A negative median alone is a weak decision rule for a small pilot. Missed updates, late responses, and the direction of individual changes have to be reported with it. If effort falls and omissions rise, the result needs investigation before anyone calls it a benefit.
 
 ## What remains open
 
-The immediate question is whether people distinguish staying ready from understanding speech when describing a specific wait. Cognitive interviews can test whether the proposed wording captures that distinction across communication preferences. If respondents consistently describe ordinary travel worry or difficulty decoding a message, the construct may need narrowing. A new name alone adds little if existing measures explain the same experience.
+The first empirical step is to ask people what staying ready means in a specific wait, before treating AMB-Q as a measure of it. Those conversations need to include people with hearing loss who use speech, people who use sign languages, and hearing people in the same setting. My own wait can suggest the question. It cannot answer it.
 
-The strongest direct evidence here concerns a reported difficulty in clinical waiting rooms. Moving to an airport changes the event, the channels and the perceived consequences of an error. Direct evidence about those differences remains a priority. Until then, the proposed gate is a controlled way to ask whether a person can set attention aside and still act on the information they need.
+Until that distinction holds, AMB stays a working name for a task. If existing measures of listening effort, worry, and sustained attention explain the same reports, the accessibility problem remains and the extra term can be retired.
 
 ## Sources and study design
 
 [Proposed conditions](https://github.com/julietaansola/Te-llaman-research/blob/main/protocols/hipotesis.md) · [Measurement plan](https://github.com/julietaansola/Te-llaman-research/blob/main/protocols/metricas.md)
 
-REF-001 · Pichora-Fuller et al. (2016) · [DOI 10.1097/AUD.0000000000000312](https://doi.org/10.1097/AUD.0000000000000312) · [PMID 27355771](https://pubmed.ncbi.nlm.nih.gov/27355771/) · Hearing Impairment and Cognitive Energy: The Framework for Understanding Effortful Listening (FUEL). Ear and Hearing, 37 (Suppl 1), 5S–27S.
+REF-001 · Pichora-Fuller et al. (2016). [Hearing Impairment and Cognitive Energy](https://doi.org/10.1097/AUD.0000000000000312).
 
-REF-002 · Alhanbali et al. (2017) · [DOI 10.1097/AUD.0000000000000361](https://doi.org/10.1097/AUD.0000000000000361) · [PMID 27541332](https://pubmed.ncbi.nlm.nih.gov/27541332/) · Self-Reported Listening-Related Effort and Fatigue in Hearing-Impaired Adults. Ear and Hearing, 38 (1), e39–e48.
+REF-002 · Alhanbali et al. (2017). [Self-Reported Listening-Related Effort and Fatigue](https://doi.org/10.1097/AUD.0000000000000361).
 
-REF-003 · Shoham et al. (2019) · [DOI 10.1007/s00127-018-1638-3](https://doi.org/10.1007/s00127-018-1638-3) · [PMID 30547211](https://pubmed.ncbi.nlm.nih.gov/30547211/) · Prevalence of anxiety disorders and symptoms in people with hearing impairment: a systematic review. Social Psychiatry and Psychiatric Epidemiology, 54 (6), 649–660.
+REF-003 · Shoham et al. (2019). [Prevalence of anxiety disorders and symptoms in people with hearing impairment](https://doi.org/10.1007/s00127-018-1638-3).
 
-REF-004 · Holman et al. (2021) · [DOI 10.1080/14992027.2020.1853261](https://doi.org/10.1080/14992027.2020.1853261) · [PMID 33390065](https://pubmed.ncbi.nlm.nih.gov/33390065/) · Can listening-related fatigue influence well-being? Examining associations between hearing loss, fatigue, activity levels and well-being. International Journal of Audiology, 60 (Suppl 2), S47–S59.
+REF-004 · Holman et al. (2021). [Can listening-related fatigue influence well-being?](https://doi.org/10.1080/14992027.2020.1853261)
 
-REF-005 · Stevens et al. (2019) · [DOI 10.1080/07317115.2018.1453908](https://doi.org/10.1080/07317115.2018.1453908) · [PMID 29702039](https://pubmed.ncbi.nlm.nih.gov/29702039/) · Communication and Healthcare: Self-Reports of People with Hearing Loss in Primary Care Settings. Clinical Gerontologist, 42 (5), 485–494.
+REF-005 · Stevens et al. (2019). [Communication and Healthcare](https://pmc.ncbi.nlm.nih.gov/articles/PMC8110317/). Figure 2.
 
-REF-007 · Gilbert et al. (2020) · [DOI 10.1037/xge0000652](https://doi.org/10.1037/xge0000652) · [PMID 31448938](https://pubmed.ncbi.nlm.nih.gov/31448938/) · Optimal use of reminders: Metacognition, effort, and cognitive offloading. Journal of Experimental Psychology: General, 149 (3), 501–517.
+REF-007 · Gilbert et al. (2020). [Optimal use of reminders](https://doi.org/10.1037/xge0000652).
+
+REF-014 · Smith et al. (2024). [The burden is very much on yourself](https://doi.org/10.1111/hex.14067).
+
+Action on Hearing Loss. Written evidence to the UK Parliament, section 8.6. [Access All Areas](https://committees.parliament.uk/writtenevidence/71753/html/).
+
+Smith, R. E. (2003). [The cost of remembering to remember](https://doi.org/10.1037/0278-7393.29.3.347).
+
+Tun, McCoy and Wingfield (2009). [Aging, hearing acuity, and the attentional costs of effortful listening](https://doi.org/10.1037/a0014802).
+
+Stothart, Mitchum and Yehnert (2015). [The attentional cost of receiving a cell phone notification](https://doi.org/10.1037/xhp0000100).

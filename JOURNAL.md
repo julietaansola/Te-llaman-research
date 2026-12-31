@@ -61,3 +61,9 @@ Research ongoing.
 [TLR-006](research/TLR-006-measurement.md) y la [guía](research/pilot/README.md) separan la comprensión del AMB-Q retrospectivo de la simulación de embarque. Se preservan los instrumentos v0.1. La propuesta de doce pares A/B sirve para planificar órdenes y guiones. C es opcional. No se calculó potencia ni se fijó un umbral de seguridad.
 
 Se suman Terwee y colaboradores (REF-018) y Eldridge y colaboradores (REF-019). El ensayo con valores ficticios comprueba el cálculo pareado, la ventana de 30 segundos y la separación de omisiones y faltantes. No prueba entrega en dispositivos. Los escenarios de fallos del Sprint 05 se mantienen aparte. La revisión de accesibilidad, las condiciones institucionales y el consentimiento propio de la simulación se resuelven antes de convocar.
+
+## 2026-12-31 · TLR-001 a TLR-004 · v0.2
+
+Research ongoing.
+
+Se incorporaron las cuatro revisiones de la autora, con las fechas de los manuscritos y las direcciones anteriores. Se distingue la experiencia que motiva la pregunta de los resultados de estudios externos. TLR-002 amplía la comparación con testimonios de personas sordas usuarias de ASL. TLR-003 y TLR-004 presentan secuencias conceptuales en listas. Los textos mantienen sus referencias adicionales. La revisión de v0.1 permanece en el historial. No se modificaron TLR-005, TLR-006 ni los instrumentos.
