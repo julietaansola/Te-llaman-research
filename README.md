@@ -54,27 +54,27 @@ Para una revisión, mantené alineados el HTML, el PDF y los resúmenes de las d
 
 ## Sprint 01B · Lectura crítica
 
-[Biblioteca y matriz](bibliography/evidence-register.md) · [Beyond Hearing](research/TLR-001-beyond-hearing.md) · [Biblioteca web](docs/library.html)
+[Biblioteca y matriz](bibliography/evidence-register.md) · [TLR-001 · Beyond Hearing: Staying Ready for a Public Call](research/TLR-001-beyond-hearing.md) · [Biblioteca web](docs/library.html)
 
 Seis textos completos y dos resúmenes pendientes. Documento conceptual sin resultados propios.
 
 ## Sprint 02 · Espacios públicos
 
-[TLR-002 · Waiting to Be Called](research/TLR-002-waiting-to-be-called.md) · [Versión web](docs/waiting-to-be-called.html) · [Fuentes y limitaciones](bibliography/evidence-register.md)
+[TLR-002 · Waiting to Be Called: Confirming a Message in Healthcare and Air Travel](research/TLR-002-waiting-to-be-called.md) · [Versión web](docs/waiting-to-be-called.html) · [Fuentes y limitaciones](bibliography/evidence-register.md)
 
 Revisión narrativa sobre salas de espera y aeropuertos, en inglés con resumen en español. Para actualizar la página desde el Markdown, ejecutar `python scripts/render_tlr002.py`. Verificar con `python tests/site.py`.
 
 ## Sprint 03 · Marco conceptual de AMB
 
-[TLR-003 · Auditory Monitoring Burden](research/TLR-003-amb-framework.md) · [Versión web](docs/amb-framework.html) · [Biblioteca](bibliography/evidence-register.md)
+[TLR-003 · Monitoring Burden: Who Keeps Track Between Announcements?](research/TLR-003-amb-framework.md) · [Versión web](docs/amb-framework.html) · [Biblioteca](bibliography/evidence-register.md)
 
-Modelo provisional con dos figuras y cuatro predicciones. Solo P1 corresponde directamente a la comparación principal vigente. Para regenerar TLR-002 y TLR-003, ejecutar `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.
+Modelo provisional con dos listas y cuatro predicciones. Solo P1 corresponde directamente a la comparación principal vigente. Para regenerar TLR-002 y TLR-003, ejecutar `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.
 
 ## Sprint 04 · Autonomía cognitiva
 
-[TLR-004 · Functional Independence Does Not Necessarily Imply Cognitive Independence](research/TLR-004-cognitive-autonomy.md) · [Versión web](docs/cognitive-autonomy.html) · [Biblioteca](bibliography/evidence-register.md)
+[TLR-004 · Who Gets to Look Away? Access, Shared Monitoring, and Choice While Waiting](research/TLR-004-cognitive-autonomy.md) · [Versión web](docs/cognitive-autonomy.html) · [Biblioteca](bibliography/evidence-register.md)
 
-Dos figuras y tres predicciones sobre el acceso directo, la posibilidad de delegar y la libertad de dirigir la atención durante la espera. Regenerar TLR-002 a TLR-004 con `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.
+Dos listas y tres predicciones sobre el acceso directo, la posibilidad de delegar y la libertad de dirigir la atención durante la espera. Regenerar TLR-002 a TLR-004 con `python scripts/render_tlr002.py` y verificar con `python tests/site.py`.
 
 ## Sprint 05 · Confianza en el silencio
 

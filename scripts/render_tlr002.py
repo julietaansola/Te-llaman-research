@@ -1,4 +1,4 @@
-"""Render working papers TLR-002 through TLR-006."""
+"""Render working papers TLR-001 through TLR-006."""
 from html import escape
 from pathlib import Path
 import csv
@@ -9,6 +9,7 @@ OUTPUT = ROOT / "docs/waiting-to-be-called.html"
 
 
 PAPERS = {
+    "TLR-001-beyond-hearing": ROOT / "docs/beyond-hearing.html",
     "TLR-002-waiting-to-be-called": OUTPUT,
     "TLR-003-amb-framework": ROOT / "docs/amb-framework.html",
     "TLR-004-cognitive-autonomy": ROOT / "docs/cognitive-autonomy.html",
@@ -76,6 +77,12 @@ figure span {display:block;margin-top:.35rem}
 #matrix dd {margin:0}
 #matrix dl {padding:0 1rem 1rem;border-left:3px solid var(--line)}
 </style>""")
+    if not any(block.startswith("### Figure ") for block in blocks) and any(block.startswith("1. ") for block in blocks):
+        lines[0] = lines[0].replace("</style>", """article h3 {font-size:1.4rem;margin-top:1.7rem}
+article ol {padding-inline-start:1.7rem}
+article li {padding:0.4rem 0 0.4rem 0.25rem}
+article li::marker {color:var(--sea);font-weight:bold}
+</style>""")
     spanish = False
     figure_open = False
     for block in blocks:
@@ -94,13 +101,25 @@ figure span {display:block;margin-top:.35rem}
             lines.append("</ol></figure>")
             figure_open = False
             continue
+        if block.startswith("### "):
+            lines.append(f"<h3>{escape(block[4:])}</h3>")
+            continue
+        if block.startswith("1. "):
+            lines.append("<ol>")
+            for number, step in enumerate(block.splitlines(), 1):
+                prefix = f"{number}. "
+                if not step.startswith(prefix):
+                    raise ValueError(f"Unexpected list numbering in {name}")
+                lines.append(f"<li>{escape(step[len(prefix):])}</li>")
+            lines.append("</ol>")
+            continue
         tag = "h1" if block.startswith("# ") else "h2" if block.startswith("## ") else "p"
         if tag == "h2":
             spanish = block == "## Resumen"
         attr = ' lang="es"' if spanish else ''
         if block == "## Resumen":
             attr += ' id="resumen"'
-        if block == "## References and reading notes":
+        if block in ("## References and reading notes", "## Sources and study design"):
             attr += ' id="sources"'
         body = re.sub(r'\[([^]]+)\]\((https://[^)]+)\)', r'<a href="\2">\1</a>', escape(block.lstrip("# ")))
         body = re.sub(r'\[([^]]+)\]\(\.\./docs/([a-z-]+\.html)\)', r'<a href="./\2">\1</a>', body)
