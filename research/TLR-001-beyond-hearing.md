@@ -1,6 +1,6 @@
 # Beyond Hearing: Staying Ready for a Public Call
 
-TLR-001 · Julieta Ansola Berreaute · Te llaman Research · Working paper v0.2 · 30 December 2026
+TLR-001 · Julieta Ansola Berreaute · Te llaman Research · Working paper v0.2.1 · 31 December 2026
 
 Research ongoing.
 
@@ -40,9 +40,9 @@ These three sources concern clinical waits. They give a reason to study the call
 
 ## The interval between messages
 
-Listening effort and staying ready are different questions. Tun, McCoy and Wingfield (2009) found that listeners with mild-to-moderate hearing loss paid a larger cost on a secondary task while recalling spoken words, even when the words were presented loudly enough to be identified. That study concerns effort during listening. It does not measure a wait between announcements.
+Listening effort and staying ready are different questions. In Tun, McCoy and Wingfield (2009), older adults with poorer hearing incurred a greater visual tracking cost while recalling spoken words than their better-hearing peers. The corresponding difference among younger adults was not statistically significant. The study concerns listening and recall. It does not measure a wait between announcements.
 
-Smith (2003) studied a different cost. People holding a delayed intention responded more slowly on an ongoing task even on trials where the expected cue did not appear. The experiments used laboratory cues, not public calls. They do show that remaining ready for a future event can occupy capacity before the event arrives. That is the interval this project wants to study.
+What does it cost to keep an intention in mind when the cue has yet to appear? In a visual task, Koslov and colleagues (REF-013) studied when people checked for a cue under different loads. Whether waiting for a public announcement carries a similar cost remains open.
 
 The Framework for Understanding Effortful Listening (REF-001) relates capacity, demand, and motivation. It gives a vocabulary for the difference between a sound that captures attention and a deliberate attempt to stay oriented. The framework does not establish a separate construct for public waits.
 
@@ -104,12 +104,14 @@ REF-005 · Stevens et al. (2019). [Communication and Healthcare](https://pmc.ncb
 
 REF-007 · Gilbert et al. (2020). [Optimal use of reminders](https://doi.org/10.1037/xge0000652).
 
+REF-013 · Koslov, Bulls and Lewis-Peacock (2022). [Monitoring strategies in prospective memory](https://doi.org/10.3758/s13421-022-01275-5).
+
 REF-014 · Smith et al. (2024). [The burden is very much on yourself](https://doi.org/10.1111/hex.14067).
 
-Action on Hearing Loss. Written evidence to the UK Parliament, section 8.6. [Access All Areas](https://committees.parliament.uk/writtenevidence/71753/html/).
+REF-020 · Action on Hearing Loss. Written evidence to the UK Parliament, section 8.6. [Written evidence reporting Access All Areas](https://committees.parliament.uk/writtenevidence/71753/html/).
 
-Smith, R. E. (2003). [The cost of remembering to remember](https://doi.org/10.1037/0278-7393.29.3.347).
+Excluded from synthesis · REF-021 · Smith, R. E. (2003). [The cost of remembering to remember](https://doi.org/10.1037/0278-7393.29.3.347).
 
-Tun, McCoy and Wingfield (2009). [Aging, hearing acuity, and the attentional costs of effortful listening](https://doi.org/10.1037/a0014802).
+REF-022 · Tun, McCoy and Wingfield (2009). [Aging, hearing acuity, and the attentional costs of effortful listening](https://doi.org/10.1037/a0014802).
 
-Stothart, Mitchum and Yehnert (2015). [The attentional cost of receiving a cell phone notification](https://doi.org/10.1037/xhp0000100).
+REF-023 · Stothart, Mitchum and Yehnert (2015). [The attentional cost of receiving a cell phone notification](https://doi.org/10.1037/xhp0000100).

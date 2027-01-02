@@ -1,8 +1,8 @@
 # Biblioteca científica · Te llaman Research
 
-30 de diciembre de 2026 · Diecinueve fichas. Quince trabajos académicos y dos documentos de literatura gris se revisaron en texto completo. Dos artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Research ongoing. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
+31 de diciembre de 2026 · Veinticuatro fichas. Dieciocho trabajos académicos y tres documentos de literatura gris se revisaron en texto completo. Tres artículos siguen pendientes de acceso integral. La selección fue temática. No constituye una revisión sistemática. Research ongoing. Ninguna fuente valida AMB, AMB-Q ni la eficacia de Te llaman.
 
-[Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md) · [TLR-005](../research/TLR-005-trust-in-silence.md) · [TLR-006](../research/TLR-006-measurement.md)
+[Auditoría de los seis artículos](../research/audit-07.md) · [Matriz CSV](evidence-matrix.csv) · [BibTeX](references.bib) · [Auditoría inicial](audit-2026-12-30.md) · [TLR-001](../research/TLR-001-beyond-hearing.md) · [TLR-002](../research/TLR-002-waiting-to-be-called.md) · [TLR-003](../research/TLR-003-amb-framework.md) · [TLR-004](../research/TLR-004-cognitive-autonomy.md) · [TLR-005](../research/TLR-005-trust-in-silence.md) · [TLR-006](../research/TLR-006-measurement.md)
 
 ## [REF-001 · Pichora-Fuller et al. (2016)](reviews/REF-001.md)
 
@@ -117,3 +117,33 @@ Estudio metodológico · texto completo · Directa para orientar la auditoría d
 CONSORT 2010 statement: extension to randomised pilot and feasibility trials
 
 Guía metodológica · texto completo · Indirecta para el diseño actual. Orienta la documentación de pérdidas y la decisión de corregir, detener o avanzar sin inferir eficacia.
+
+## [REF-020 · Action on Hearing Loss (2016)](reviews/REF-020.md)
+
+Written evidence (NHS0082) — Long-Term Sustainability of the NHS
+
+Texto completo · literatura gris · Directa para llamados clínicos. Registrar por separado dificultad, verificación y turno perdido.
+
+## [REF-021 · Smith, R. E. (2003)](reviews/REF-021.md)
+
+The cost of remembering to remember in event-based prospective memory: Investigating the capacity demands of delayed intention performance
+
+Resumen · excluido de la síntesis · Indirecta. Candidata para comparar el costo de mantener una intención con el de vigilar un canal incierto.
+
+## [REF-022 · Tun, McCoy y Wingfield (2009)](reviews/REF-022.md)
+
+Aging, hearing acuity, and the attentional costs of effortful listening
+
+Texto completo · Indirecta. Separar el esfuerzo al procesar palabras de la atención entre anuncios.
+
+## [REF-023 · Stothart, Mitchum y Yehnert (2015)](reviews/REF-023.md)
+
+The attentional cost of receiving a cell phone notification
+
+Texto completo · Indirecta. Medir interrupciones y reanudación junto con los beneficios de recibir el aviso.
+
+## [REF-024 · Shende et al. (2025)](reviews/REF-024.md)
+
+Everyday challenges and solutions for individuals aging with deafness
+
+Texto completo · Directa para barreras en transporte. Ofrecer vías alternativas de confirmación y estudiar su costo.

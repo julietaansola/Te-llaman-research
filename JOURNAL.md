@@ -67,3 +67,9 @@ Se suman Terwee y colaboradores (REF-018) y Eldridge y colaboradores (REF-019). 
 Research ongoing.
 
 Se incorporaron las cuatro revisiones de la autora, con las fechas de los manuscritos y las direcciones anteriores. Se distingue la experiencia que motiva la pregunta de los resultados de estudios externos. TLR-002 amplía la comparación con testimonios de personas sordas usuarias de ASL. TLR-003 y TLR-004 presentan secuencias conceptuales en listas. Los textos mantienen sus referencias adicionales. La revisión de v0.1 permanece en el historial. No se modificaron TLR-005, TLR-006 ni los instrumentos.
+
+## 2026-12-31 · Sprint 07 · Alcance de AMB
+
+Research ongoing.
+
+[Auditoría de los seis textos](research/audit-07.md). Incorporamos REF-020 a REF-024. TLR-001 a 003 pasan a v0.2.1 con referencias trazables y límites de inferencia. TLR-004 mantiene v0.2. TLR-005 y 006 pasan a v0.1.1 con ejemplos narrativos ficticios sobre cobertura y actividades no iniciadas. Sin cambios de instrumentos, condiciones ni datos. REF-006, 008 y 021 quedan fuera de la síntesis. Sigue abierta la distinción entre AMB, memoria prospectiva y ansiedad.

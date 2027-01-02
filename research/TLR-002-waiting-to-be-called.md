@@ -1,6 +1,6 @@
 # Waiting to Be Called: Confirming a Message in Healthcare and Air Travel
 
-TLR-002 · Julieta Ansola Berreaute · Te llaman Research · Narrative review v0.2 · 30 December 2026
+TLR-002 · Julieta Ansola Berreaute · Te llaman Research · Narrative review v0.2.1 · 31 December 2026
 
 Research ongoing.
 
@@ -102,9 +102,9 @@ REF-011 · GAO (2022). [Passengers with Disabilities](https://www.gao.gov/assets
 
 REF-014 · Smith et al. (2024). [The burden is very much on yourself](https://doi.org/10.1111/hex.14067).
 
-Shende et al. (2025). [Everyday challenges and solutions for individuals aging with deafness](https://pmc.ncbi.nlm.nih.gov/articles/PMC12401488/).
+REF-024 · Shende et al. (2025). [Everyday challenges and solutions for individuals aging with deafness](https://pmc.ncbi.nlm.nih.gov/articles/PMC12401488/).
 
-Action on Hearing Loss. [Written evidence, section 8.6](https://committees.parliament.uk/writtenevidence/71753/html/).
+REF-020 · Action on Hearing Loss. [Written evidence, section 8.6](https://committees.parliament.uk/writtenevidence/71753/html/).
 
 REF-003 · Shoham et al. (2019). [Anxiety and hearing impairment](https://doi.org/10.1007/s00127-018-1638-3).
 

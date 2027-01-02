@@ -1,6 +1,6 @@
 # Monitoring Burden: Who Keeps Track Between Announcements?
 
-TLR-003 · Julieta Ansola Berreaute · Te llaman Research · Conceptual paper v0.2 · 30 December 2026
+TLR-003 · Julieta Ansola Berreaute · Te llaman Research · Conceptual paper v0.2.1 · 31 December 2026
 
 Research ongoing.
 
@@ -60,9 +60,9 @@ The phases can overlap. One glance can resolve a previous message and check for 
 
 ## What existing constructs already explain
 
-Listening effort. FUEL (REF-001) relates resource allocation to demands, capacity, and motivation. Staying ready may be an application of that account to a longer interval. If people describe only difficulty decoding words, the broader label adds little in that setting. Tun and colleagues (2009) show that effortful listening can cost a secondary task even when words are identified correctly. That cost occurs during listening. It is not yet a measure of the wait between calls.
+Listening effort. FUEL (REF-001) relates resource allocation to demands, capacity, and motivation. Staying ready may be an application of that account to a longer interval. If people describe only difficulty decoding words, the broader label adds little in that setting. Tun and colleagues (2009) found a larger tracking cost during recall of spoken words in older adults with poorer hearing than in their better-hearing peers. The corresponding difference in younger adults was not statistically significant. It is not yet a measure of the wait between calls.
 
-Prospective memory. Smith (2003) found slower responses on an ongoing task when people were holding a delayed intention, including on trials where the cue did not appear. The studies used laboratory cues. They are the closest experimental precedent for a cost that continues while nothing happens. Koslov and colleagues (REF-013) found that early, frequent monitoring differed from later, less frequent monitoring, and that the relation depended on cognitive load. Their study used visual stimuli and students.
+Prospective memory. Holding an intention to act on a future cue might explain the checks between announcements. Koslov and colleagues (REF-013) found that early, frequent monitoring differed from later, less frequent monitoring, and that the relation depended on cognitive load. Their study used visual stimuli and students.
 
 Cognitive offloading. Gilbert and colleagues (REF-007) found that reminder use depended in part on beliefs about memory. A personal alert may change where attention goes. A reminder for a known intention and a service that must first discover a gate change have different failure modes. Stothart and colleagues (2015) found that receiving a notification disrupted attention even when the person did not touch the phone. An alert can therefore reduce one demand and add another.
 
@@ -108,10 +108,10 @@ REF-012 · Strand et al. (2020). [Jingle and jangle](https://doi.org/10.1080/257
 
 REF-013 · Koslov, Bulls and Lewis-Peacock (2022). [Monitoring strategies in prospective memory](https://doi.org/10.3758/s13421-022-01275-5).
 
-Smith, R. E. (2003). [The cost of remembering to remember](https://doi.org/10.1037/0278-7393.29.3.347).
+Excluded from synthesis · REF-021 · Smith, R. E. (2003). [The cost of remembering to remember](https://doi.org/10.1037/0278-7393.29.3.347).
 
-Tun, McCoy and Wingfield (2009). [Attentional costs of effortful listening](https://doi.org/10.1037/a0014802).
+REF-022 · Tun, McCoy and Wingfield (2009). [Attentional costs of effortful listening](https://doi.org/10.1037/a0014802).
 
-Stothart, Mitchum and Yehnert (2015). [Attentional cost of a cell phone notification](https://doi.org/10.1037/xhp0000100).
+REF-023 · Stothart, Mitchum and Yehnert (2015). [Attentional cost of a cell phone notification](https://doi.org/10.1037/xhp0000100).
 
 This conceptual comparison is not a systematic review and not a search establishing novelty. See the [evidence register](https://github.com/julietaansola/Te-llaman-research/blob/main/bibliography/evidence-register.md), [hypotheses](https://github.com/julietaansola/Te-llaman-research/blob/main/protocols/hipotesis.md), [measurement plan](https://github.com/julietaansola/Te-llaman-research/blob/main/protocols/metricas.md), and [AMB-Q v0.1](https://github.com/julietaansola/Te-llaman-research/blob/main/protocols/amb-q.md).

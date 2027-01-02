@@ -32,7 +32,7 @@ library = (docs / "library.html").read_text()
 bib = (root / "bibliography/references.bib").read_text()
 with (root / "bibliography/evidence-matrix.csv").open() as matrix:
     records = list(csv.DictReader(matrix))
-assert len(records) == len(set(row["ID"] for row in records)) == 19
+assert len(records) == len(set(row["ID"] for row in records)) == 24
 for row in records:
     key = row["ID"]
     note = (root / "bibliography/reviews" / (key + ".md")).read_text()
@@ -42,9 +42,23 @@ for row in records:
         if row[field]:
             assert all(row[field] in text for text in (entry, note, library))
         else:
-            assert key in ("REF-010", "REF-011")
+            assert key in ("REF-010", "REF-011", "REF-020")
             url = re.search(r"url = [{]([^}]+)", entry).group(1)
             assert url in library and url in note
+
+# Match external citations to the exact record, including excluded sources.
+for paper in (root / "research").glob("TLR-*.md"):
+    for line in paper.read_text().splitlines():
+        for url in re.findall(r"\]\((https://(?!github\.com/)[^)]+)\)", line):
+            citation = re.search(r"REF-\d{3}", line)
+            assert citation, (paper, url)
+            key = citation.group()
+            entry = bib.split("{" + key.replace("-", "") + ",", 1)[1].split("\n}", 1)[0]
+            row = next(record for record in records if record["ID"] == key)
+            assert url in entry or url in (
+                "https://doi.org/" + row["DOI"],
+                "https://pubmed.ncbi.nlm.nih.gov/" + row["PMID"] + "/",
+            ), (paper, key, url)
 
 with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=docs)) as server, sync_playwright() as pw:
     Thread(target=server.serve_forever, daemon=True).start()
@@ -85,13 +99,13 @@ with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, dir
             assert page.locator('#documentos a[download]').count() == 2
             paths = page.locator('#documentos a[href$=".html"]').evaluate_all("links => links.map(a=>a.href)")
             assert len(paths) == 2
-            for route, lang, count in (("library", "es", 17), ("beyond-hearing", "en", 0), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1), ("measurement", "en", 0)):
+            for route, lang, count in (("library", "es", 21), ("beyond-hearing", "en", 0), ("waiting-to-be-called", "en", 1), ("amb-framework", "en", 0), ("cognitive-autonomy", "en", 1), ("trust-in-silence", "en", 1), ("measurement", "en", 0)):
                 page.goto(origin + home)
                 page.locator(f'a[href="./{route}.html"]').click()
                 assert page.locator("html").get_attribute("lang") == lang
                 assert page.locator("main h1").count() == 1
                 revised = {
-                    "beyond-hearing": (2, 9, 0),
+                    "beyond-hearing": (2, 10, 0),
                     "waiting-to-be-called": (2, 3, 0),
                     "amb-framework": (3, 9, 2),
                     "cognitive-autonomy": (3, 6, 2),
